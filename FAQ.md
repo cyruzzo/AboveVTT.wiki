@@ -13,13 +13,28 @@ As soon as we add support for Safari, this will "just work"
 ### How do I upload my images for maps, tokens, etc?
 AboveVTT doesn't host any images so you'll need to upload them somewhere else, and then use the **publicly available** url. I made the **publicly available** part bold because that is the most important part. Any url that you use must be available to anyone or your players will not see what you see. We recommend testing the url in a private browsing tab before you use it. The url also needs to be for the image directly. Some hosting sites will give you a url to a page that shows you the image, but we need a url that points directly to the image. You may need to right-click the image and select "copy image address".
 
+### What hosting sites do you recommend?
+- S3 (if you know what you're doing there)
+- Dropbox
+- Imgur (make sure you right-click the image to get the url)
+- Your own private Discord (post the image, right-click it, then "copy link")
+- Reddit (similar to Imgur, just post it somewhere, right-click it, then "copy image address")
+- Google Drive (Make sure the image is shared with "anyone with the link" and test it in a private browsing window. This is BY FAR the most finicky hosting site that we've encountered)
+- If you've had good luck with other hosting sites, let us know so we can update this list!
+
 ### As a DM, how can I see what my player's see?
 Go to the campaign page, and click the "Join AboveVTT" button on any character. This will open the game in a new tab as that character. 
 
 ### When I join as both DM and Character, I see rolls that are supposed to be private to me
 This is because you're viewing both as the same account. The rolls that are private to you, are private to your account. So your account has access to those rolls regardless of where you view them. Don't worry, your players won't see those rolls. You can create a second account, if you don't trust us, but you could also just trust us on this one 🙂
 
+### Can I disable the digital dice?
+We love D&D Beyond, and we love their dice. We don't plan on bypassing them in any way. Some people have used the beyond20 plugin for that, but some people have also had issues with that plugin. We don't test with that plugin, so if you use it, do so at your own risk.
 
+### My digital dice are slow
+1. Turn on hardware acceleration in your browser.
+2. In DDB Go to 'My Collection' --> 'My Dice' --> Option Wheel -> Shadow Quality: Low.
+3. [Read more about it on DDB](https://www.dndbeyond.com/forums/d-d-beyond-general/d-d-beyond-feedback/digital-dice-feedback/66070-slow-or-laggy-animation?page=4)
 
 
 
