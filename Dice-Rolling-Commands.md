@@ -24,6 +24,16 @@ The dice notation is the same as you may have seen elsewhere. It looks like some
 
 ### Modifiers
 Modifiers are just the number that you add or subtract from the result. You can use flat numbers, or you can use your characters stat modifiers! For example, if my character has a +3 strength modifier, I could roll to hit with `/r 1d20+3 `, but I could also use `/hit 1d20+STR`. Then for damage, since I get to add my strength modifier and my proficiency bonus, I could use `/dmg 1d8+STR+PB`.
+- `+1`, `+2`, etc
+- `-1`, `-2`, etc
+- `+STR`
+- `+DEX`
+- `+CON`
+- `+INT`
+- `+WIS`
+- `+CHA`
+- `+PB` (proficiency bonus)
+
 
 ### Optional Extra Info
 This is mostly just flavor text, but `/r` and `/roll` have a little extra parsing that isn't worth typing out. For example, if you named your weapon "Goblin Slayer" you can add that to the end of your command and it will display in the gamelog. In the examples below, my strength modifier is `-1` and my proficiency bonus is `+3`.
