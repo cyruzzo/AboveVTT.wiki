@@ -10,7 +10,7 @@ The format is pretty simple. It's `<command> <dice>±<modifiers> <optional-extra
 - `/dmg` roll damage
 - `/save` roll a saving throw
 - `/skill` roll a skill check
-- `/heal` (coming soon)
+- `/heal` roll for a healing ability
 
 ### Dice
 The dice notation is the same as you may have seen elsewhere. It looks like something this `<number>d<sides>` where `<number>` is the number of dice you want to roll, and <sides> is the type of dice to roll. For example, `1d20` is a single twenty-sided die, and 2d12 is two twelve-sided dice. These are the <sides> that DDB supports (we use their dice so we can only support what they support).
@@ -57,7 +57,7 @@ To roll with disadvantage, use this `/hit 2d20kl1`. That means roll two, twenty-
 - `/dmg 2d6kh1+DEX+PB Savage Shortsword Attack` - The Savage Attacker feat allows you to reroll damage and keep the highest!
 - `/save 1d20+CHA Please don't kill me`
 - `/skill 1d20+DEX+PB Thieves' Tools`
-- `/heal 2d4+2 Potion of Healing` (coming soon. For now you can do `/r 2d4+2 Potion of Healing:heal`)
+- `/heal 2d4+2 Potion of Healing`
 
 # Buttons!!!
 OK, now that we know how to use these dice rolling commands, let's make it easier on ourselves. Instead of typing these commands every time, we can add buttons to our character sheets that execute these commands for us! 
