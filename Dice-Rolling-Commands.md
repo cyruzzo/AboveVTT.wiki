@@ -75,5 +75,19 @@ And another for your potion of healing
 <img width="599" alt="Screenshot 2023-02-13 at 4 51 22 PM" src="https://user-images.githubusercontent.com/584771/218592372-08ef92db-3a7f-4112-82e9-36406d921c39.png">
 
 
+### Multiple Buttons
+You can also add multiple buttons! For example:  
+```
+Some Note: /hit 2d20kh1 Advantage /dmg 2d10 big damage
+```
+would find these matches: `['/hit 2d20kh1 Advantage ', '/dmg 2d10 big damage']` as seen here:  
+<img width="605" alt="Screenshot 2023-02-18 at 8 35 01 AM" src="https://user-images.githubusercontent.com/584771/219871502-54ea3de3-2360-46b4-8ae1-15ebe30c2ef3.png">
+
+If you want to add notes between them, simply add an extra `/` before your comment like this:  
+```
+Flying Kick to hit: /hit 2d20kh1+DEX+PB+1 Flying Kick/<br/>Flying Kick + Charger: /dmg 2d4+1d8+DEX+1 Flying Kick + Charger/<br/>Flying Kick + Push Damage: /dmg 3d4+DEX+1 Flying Kick + Push/<br/>Charger Damage: /dmg 1d4+1d8+DEX+1 Charger Strike/
+```
+
+<img width="593" alt="Screenshot_2023-02-22_at_9 32 58_PM" src="https://user-images.githubusercontent.com/584771/222492446-f720cb35-75fe-48cc-94fd-8c8a1931717c.png">
 
 
