@@ -50,3 +50,4 @@ CSV in text editor:
 
 ![image](https://user-images.githubusercontent.com/65363489/231725929-6b66a045-c5ef-45e8-8dc1-9826f2a040db.png)
 
+*Note: Avoid using special characters like `'`
