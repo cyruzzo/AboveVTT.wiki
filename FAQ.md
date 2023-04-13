@@ -36,6 +36,15 @@ We love D&D Beyond, and we love their dice. We don't plan on bypassing them in a
 2. In DDB Go to 'My Collection' --> 'My Dice' --> Option Wheel -> Shadow Quality: Low.
 3. [Read more about it on DDB](https://www.dndbeyond.com/forums/d-d-beyond-general/d-d-beyond-feedback/digital-dice-feedback/66070-slow-or-laggy-animation?page=4)
 
+### Audio CSV format
 
+You can create CSV (comma-separated values) files of your music links. Tags are included and required in the CSV although they aren't used at the moment they are planned to be used for search's or groupings once a ui has been figured out for adding tags. 
 
+CSV in excel:
+
+![image](https://user-images.githubusercontent.com/65363489/231725830-7a9657a0-6f73-45bc-9927-b45f1bc0ba9d.png)
+
+CSV in text editor:
+
+![image](https://user-images.githubusercontent.com/65363489/231725929-6b66a045-c5ef-45e8-8dc1-9826f2a040db.png)
 
