@@ -38,7 +38,7 @@ We love D&D Beyond, and we love their dice. We don't plan on bypassing them in a
 
 ### Audio CSV format
 
-You can create CSV (comma-separated values) files of your music links. Tags are included and required in the CSV although they aren't used at the moment they are planned to be used for search's or groupings once a ui has been figured out for adding tags. 
+You can create CSV (comma-separated values) files of your music links. Tags are included and required in the CSV although tags aren't available in the UI at the moment they can be used for search terms. 
 
 Save the file as a .csv file with the below format.
 
