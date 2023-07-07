@@ -40,6 +40,8 @@ We love D&D Beyond, and we love their dice. We don't plan on bypassing them in a
 
 You can create CSV (comma-separated values) files of your music links. Tags are included and required in the CSV although tags aren't available in the UI at the moment they can be used for search terms. 
 
+The titles `name`, `src`, and `tags` must be lowercase.
+
 Save the file as a .csv file with the below format.
 
 CSV in excel:
