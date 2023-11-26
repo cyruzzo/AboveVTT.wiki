@@ -7,7 +7,7 @@ Check out the sidebar for quick navigation 👉
 - [Firefox Addon](https://addons.mozilla.org/en-US/firefox/addon/abovevtt/)
 
 # Community
-- The [AboveVTT Discord](https://discord.gg/rPUxwrt6) is the most active.
+- The [AboveVTT Discord](https://discord.gg/cMkYKqGzRh) is the most active.
 - The [/r/AboveVTT subredddit](https://www.reddit.com/r/AboveVTT/) is also a thing, but much less active.
 
 # Contribute
