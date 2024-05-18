@@ -72,6 +72,10 @@ For example, `/r 2d20kh1ro<3` and `/r 2d20ro<3kh1` are identical functions.
 - `/skill 1d20+DEX+PB Thieves' Tools`
 - `/heal 2d4+2 Potion of Healing`
 
+Note buttons (see below) have a special command `/ir` which will add the roll to icon roll queues. This functions like `/r`. 
+
+Example: `/ir 1d4 Bless`
+
 # Buttons!!!
 OK, now that we know how to use these dice rolling commands, let's make it easier on ourselves. Instead of typing these commands every time, we can add buttons to our character sheets that execute these commands for us! 
 
@@ -86,8 +90,6 @@ Here's one for Toll the Dead!
 
 And another for your potion of healing  
 <img width="599" alt="Screenshot 2023-02-13 at 4 51 22 PM" src="https://user-images.githubusercontent.com/584771/218592372-08ef92db-3a7f-4112-82e9-36406d921c39.png">
-
-Note buttons have a special command `/ir` which will add the roll to icon roll queues (clicking the icon for the action on the left). This functions like `/r`. Example: `/ir 1d4 Bless`
 
 
 ### Multiple Buttons
