@@ -87,6 +87,8 @@ Here's one for Toll the Dead!
 And another for your potion of healing  
 <img width="599" alt="Screenshot 2023-02-13 at 4 51 22 PM" src="https://user-images.githubusercontent.com/584771/218592372-08ef92db-3a7f-4112-82e9-36406d921c39.png">
 
+Note buttons have a special command `/ir` which will add the roll to Icon roll queues (clicking the icon for the action on the left). This functions like `/r`. Example: `/ir 1d4 Bless`
+
 
 ### Multiple Buttons
 You can also add multiple buttons! For example:  
