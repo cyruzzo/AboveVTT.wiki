@@ -38,7 +38,7 @@ We love D&D Beyond, and we love their dice. We don't plan on bypassing them in a
 
 ### Audio CSV format
 
-You can create CSV (comma-separated values) files of your music links. All 3 titles (columns) are required.
+You can create CSV (comma-separated values) files of your music links. All 3 titles (columns) are required. Tags should be seperated by `|`
 
 The titles `name`, `src`, and `tags` must be lowercase.
 
