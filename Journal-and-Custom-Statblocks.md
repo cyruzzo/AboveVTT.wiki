@@ -31,12 +31,12 @@ There are also several shortcuts that can be used in notes, statblocks and chat.
 
 | Type   | Example |
 | -------- | ------- |
-| Monster | [monster]4775801-ape;Ape[/monster] will display Ape and link/tooltip to the ape statblock above |
+| Monster | [monster]`monster id`;`display text`[/monster] will display Ape and link/tooltip to the ape statblock above |
 | Spell | [spell]`spell id`;`display text`[/spell]  |
-| Magic Item | [magicItem]4775801-ape;Ape[/magicItem]  |
+| Magic Item | [magicItem]`magic item id`;`display text`[/magicItem]  |
 | Language | [language=`language name`]Text to write in the selected language[/language] eg. [language=draconic]This will be only readable to those with the draconic language or the DM[/language] |
-| Weapon Property | [wprop]Sap[/wprop]  |
-| Equipment | [item]406-ball-bearings;Ball Bearings[/item]  |
+| Weapon Property | [wprop]`weapon property`[/wprop] eg.[wrop]Sap[/wprop]  |
+| Equipment | [item]`equipment id`;`display text`[/item] eg. [item]406-ball-bearings;Ball Bearings[/item]  |
 | Roll | for adding complex roll buttons using chat roll commands eg. [roll]/r 2d20kh1+1d6+4[/roll] |
 | Tracker | create a tracker for spells, abilities or other purposes. [track]Rage 2[/track] will create a tracker beside the word rage with default value of 2 |
 
