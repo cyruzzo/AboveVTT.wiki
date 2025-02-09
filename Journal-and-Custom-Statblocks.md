@@ -39,5 +39,6 @@ There are also several shortcuts that can be used in notes, statblocks and chat.
 | Equipment | [item]`equipment id`;`display text`[/item] <br>eg. [item]406-ball-bearings;Ball Bearings[/item]  |
 | Roll | Most simple rolls are auto detected but this can be used for adding complex roll buttons using chat roll commands<br> eg. [roll]/r 2d20kh1+1d6+4[/roll] |
 | Tracker | create a tracker for spells, abilities or other purposes. <br>eg. [track]Rage 2[/track] will create a tracker beside the word rage with default value of 2 |
+| Note | This will be created from the above when copying a note link but can also be used with notes that have unique names <br>eg. if only 1 note has the word `treasure` in it or is named `treasure list` you could use [note]treasure[/note] instead of also needing the id from copying the link |
 
 
