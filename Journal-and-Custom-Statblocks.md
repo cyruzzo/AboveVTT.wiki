@@ -31,7 +31,7 @@ There are also several shortcuts that can be used in notes, statblocks and chat.
 
 | Type   | Example |
 | -------- | ------- |
-| Monster | [monster]`monster id`;`display text`[/monster] <br> will display Ape and link/tooltip to the ape statblock above |
+| Monster | [monster]`monster id`;`display text`[/monster] <br> eg. [monster]4775801-ape;Ape[/monster] will display Ape and link/tooltip to the ape statblock above |
 | Spell | [spell]`spell id`;`display text`[/spell]  |
 | Magic Item | [magicItem]`magic item id`;`display text`[/magicItem]  |
 | Language | [language=`language name`]Text to write in the selected language[/language] <br>eg. [language=draconic]This will be only readable to those with the draconic language or the DM[/language] |
