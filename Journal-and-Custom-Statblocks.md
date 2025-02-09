@@ -15,7 +15,7 @@ You can prevent auto tooltips or other abovevtt formatting by highlighting text 
 
 #### Adding tooltips manually from the link tool
 
-You can add tooltips for various DDB items from the link tool. Enter the URL, text to display and select DDB Tooltip link in the class dropdown
+You can add tooltips for various DDB items from the link tool. Enter the URL, text to display and select DDB Tooltip link in the class dropdown<br><br>
 ![image](https://github.com/user-attachments/assets/d0b1bcc8-c104-4c35-bf24-4f370dcd9e8a)
 
 #### Adding tooltips to other existing notes
