@@ -35,7 +35,7 @@ There are also several shortcuts that can be used in notes, statblocks and chat.
 | Spell | [spell]`spell id`;`display text`[/spell]  |
 | Magic Item | [magicItem]`magic item id`;`display text`[/magicItem]  |
 | Language | [language=`language name`]Text to write in the selected language[/language] <br>eg. [language=draconic]This will be only readable to those with the draconic language or the DM[/language] |
-| Weapon Property | [wprop]`weapon property`[/wprop] <br>eg.[wrop]Sap[/wprop]  |
+| Weapon Property | [wprop]`weapon property`[/wprop] <br>eg.[wprop]Sap[/wprop]  |
 | Equipment | [item]`equipment id`;`display text`[/item] <br>eg. [item]406-ball-bearings;Ball Bearings[/item]  |
 | Roll | Most simple rolls are auto detected but this can be used for adding complex roll buttons using chat roll commands<br> eg. [roll]/r 2d20kh1+1d6+4[/roll] |
 | Tracker | create a tracker for spells, abilities or other purposes. <br>eg. [track]Rage 2[/track] will create a tracker beside the word rage with default value of 2 |
