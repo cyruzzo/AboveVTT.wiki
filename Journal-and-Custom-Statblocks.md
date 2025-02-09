@@ -13,19 +13,19 @@ Some words will be have tooltips auto applied. They list as follows:
 
 You can prevent auto tooltips or other abovevtt formatting by highlighting text then select formats->containers->ignore abovevtt auto formating.
 
-### Adding tooltips manually from the link tool
+#### Adding tooltips manually from the link tool
 
 You can add tooltips for various DDB items from the link tool. Enter the URL, text to display and select DDB Tooltip link in the class dropdown
 ![image](https://github.com/user-attachments/assets/d0b1bcc8-c104-4c35-bf24-4f370dcd9e8a)
 
-### Adding tooltips to other existing notes
+#### Adding tooltips to other existing notes
 
 After creating a note you can right click it and select copy note link. This will copy a shortcut you can paste into other notes or statblocks to create a tooltip/link for that note.<br><br>
 
 ![image](https://github.com/user-attachments/assets/1a78a0a4-8d61-4ac3-ada0-c8bf6ee2624f)
 
 
-### Journal Shortcuts
+#### Journal Shortcuts
 
 There are also several shortcuts that can be used in notes, statblocks and chat. Several of these may require an item/page id, for example from a monster URL `https://www.dndbeyond.com/monsters/4775801-ape` the id would be the final part `4775801-ape`. Text after a `;` is generally the display text.
 
