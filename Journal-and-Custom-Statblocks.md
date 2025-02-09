@@ -20,7 +20,7 @@ You can add tooltips for various DDB items from the link tool. Enter the URL, te
 
 ### Adding tooltips to other existing notes
 
-After creating a note you can right click it and select copy note link. This will copy a shortcut you can paste into other notes or statblocks to create a tooltip/link for that note.
+After creating a note you can right click it and select copy note link. This will copy a shortcut you can paste into other notes or statblocks to create a tooltip/link for that note.<br><br>
 
 ![image](https://github.com/user-attachments/assets/1a78a0a4-8d61-4ac3-ada0-c8bf6ee2624f)
 
