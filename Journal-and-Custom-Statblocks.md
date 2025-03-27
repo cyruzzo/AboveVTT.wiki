@@ -94,7 +94,7 @@ The following will always be detected. Words or text in `[]` seperated by `|` ar
 
 `[the|a|an] [1 to 4 words (spell name)] spell[.|:|,]`
 
-If the text `Spellcasting.` is detected in the stat block spells after this will be auto tooltiped and tracked in the following formats. Note: auto tooltips currently point to 2014 spells as www.dndbeyond.com/fireball without an id points to 2014. For 2024 tooltips see how to add them manually below.
+If the text `Spellcasting.` is detected in the stat block spells after this will be auto tooltiped and tracked in the following formats. Note: auto tooltips currently point to 2014 spells as `www.dndbeyond.com/fireball` without an id points to 2014. For 2024 tooltips see how to add them manually below.
 
 Spell names following
 
