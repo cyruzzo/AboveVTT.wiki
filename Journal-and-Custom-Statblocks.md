@@ -1,3 +1,62 @@
+### Auto Formatting and detection
+For the following formatting much of it is done to automatically detect official formatting of stat blocks. Punctuation and space is often important for auto detection.
+
+#### HP, AC, Initiative
+
+HP, AC and Initiative will be auto detected in the following formats the first time they are detected in a stat block.
+
+`HP 60 (10d10+5)`
+`Hit Points 60 (10d10+5)`
+
+`AC 15`
+`Armor Class 15`
+
+`Initiative +4`
+
+#### Abilities/Attacks
+
+Attack and ability titles will be detected as the first 1 to 7 words followed by a period. These will automatically be bolded and italicized.
+
+`Force Blast.`
+
+Abilities that have a recharge ability will detect the recharge in the following format.
+
+`Breath Weapon (Recharge 5-6)`
+
+
+#### Attacks
+
+When following a roll a roll title the following will automatically be italicized
+
+`Melee Weapon Attack:`
+`Melee Weapon Attack:`
+`Melee Weapon Attack:`
+`Melee Weapon Attack:`
+
+
+
+#### Roll Button detection
+
+Simple rolls that follow the following formats will be auto converted to roll buttons. If these rolls are in the same paragraph as an ability title they will roll with that title as the roll name. Damage type will be picked up if damage type follows a damage roll. 
+
+`+5` : will roll a d20+5
+
+`-5`
+
+`1d6+10`
+
+`1d6+10 fire damage`
+
+`1d20-10`
+
+`(1d6+4)`
+
+`(1d6+4) fire damage`
+
+For more complex rolls see the shortcuts section at the bottom of this page.
+
+
+
 ### Tooltips and Shortcuts
 
 #### Auto tooltips
