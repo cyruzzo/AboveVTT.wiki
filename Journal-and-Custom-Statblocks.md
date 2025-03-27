@@ -23,6 +23,8 @@ Abilities that have a recharge ability will detect the recharge in the following
 
 `Breath Weapon (Recharge 5-6).`
 
+`Breath Weapon (Recharge 6).`
+
 
 #### Attacks
 
