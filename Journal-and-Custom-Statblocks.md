@@ -169,6 +169,7 @@ There are also several shortcuts that can be used in notes, statblocks and chat.
 | Monster | [monster]`monster id`;`display text`[/monster] <br> eg. [monster]4775801-ape;Ape[/monster] will display Ape and link/tooltip to the ape statblock above |
 | Spell | [spell]`spell id`;`display text`[/spell]  |
 | Magic Item | [magicItem]`magic item id`;`display text`[/magicItem]  |
+| Source Section | [source]`section link`;`display text`[/source]  <br> eg. [source]https://www.dndbeyond.com/sources/dnd/free-rules/equipment#LifestyleExpenses;Lifestyle Expenses[/source] - you can find these links by hovering and clicking any link icon beside a header in a DDB source then copying from the url bar. |
 | Language | [language=`language name`]Text to write in the selected language[/language] <br>eg. [language=draconic]This will be only readable to those with the draconic language or the DM[/language] |
 | Weapon Property | [wprop]`weapon property`[/wprop] <br>eg.[wprop]Sap[/wprop] or [wprop]Light[/wprop]  |
 | Equipment | [item]`equipment id`;`display text`[/item] <br>eg. [item]406-ball-bearings;Ball Bearings[/item]  |
