@@ -26,14 +26,43 @@ Abilities that have a recharge ability will detect the recharge in the following
 
 #### Attacks
 
-When following a roll a roll title the following will automatically be italicized
+When following an ability title as above the following will automatically be italicized
 
 `Melee Weapon Attack:`
-`Melee Weapon Attack:`
-`Melee Weapon Attack:`
-`Melee Weapon Attack:`
 
+`Melee Spell Attack:`
 
+`Melee Attack Roll:`
+
+`Ranged Weapon Attack:`
+
+`Ranged Spell Attack:`
+
+`Ranged Attack Roll:`
+
+`Melee or Ranged Weapon Attack:`
+
+`Melee or Ranged Spell Attack:`
+
+`Melee or Ranged  Attack Roll:`
+
+The following will automatically be italicized when found anywhere
+
+`Hit:`
+
+`Hit or Miss:`
+
+`Trigger:`
+
+`Response:`
+
+`Failure:`
+
+`Success:`
+
+`Success or Failure:`
+
+`Failure or Success:`
 
 #### Roll Button detection
 
@@ -58,6 +87,28 @@ For more complex rolls see the shortcuts section at the bottom of this page.
 
 
 ### Tooltips and Shortcuts
+
+#### Auto Spell tooltips
+
+The following will always be detected. Words or text in `[]` seperated by `|` are interchangeable `[]` is not detected just used to show groupings below.
+
+`[the|a|an] [1 to 4 words (spell name)] spell[.|:|,]`
+
+If the text `Spellcasting.` is detected in the stat block spells after this will be auto tooltiped and tracked in the following formats. Note: auto tooltips currently point to 2014 spells as www.dndbeyond.com/fireball without an id points to 2014. For 2024 tooltips see how to add them manually below.
+
+Spell names following
+
+`Cantrips (at will):`
+
+`At Will:`
+
+`#/Day:`
+
+`#/Day Each:`
+
+`# level (# slots):`
+
+
 
 #### Auto tooltips
 
