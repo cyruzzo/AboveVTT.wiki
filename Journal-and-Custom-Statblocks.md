@@ -19,7 +19,7 @@ Attack and ability titles will be detected as the first 1 to 7 words followed by
 
 `Force Blast.`
 
-Abilities that have a recharge ability will detect the recharge in the following format.
+Abilities that have a recharge ability will detect the recharge in the following format. Recharge buttons currently only roll d6's, any number can replace the 5.
 
 `Breath Weapon (Recharge 5-6).`
 
