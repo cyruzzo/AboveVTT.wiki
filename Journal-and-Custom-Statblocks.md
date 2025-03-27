@@ -5,10 +5,12 @@ If auto formatting is not wanted for a section you can find an `ignore AboveVTT 
 
 #### HP, AC, Initiative
 
-HP, AC and Initiative will be auto detected in the following formats the first time they are detected in a stat block.
+HP, AC and Initiative will be auto detected in the following formats the first time they are detected in a stat block. Note: if no average hp is included it will set to 0 unless the token is set to roll or use Max hp and vice versa for if no roll is set.
 
-`HP 60 (10d10+5)`
-`Hit Points 60 (10d10+5)`
+These can also be manually set in formats -> abovevtt statblock stats.
+
+`HP 60 (10d10+5)` `HP 60` `HP (10d10+5)` 
+`Hit Points 60 (10d10+5)` `Hit Points 60` `Hit Points (10d10+5)`
 
 `AC 15`
 `Armor Class 15`
