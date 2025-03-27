@@ -86,7 +86,7 @@ Simple rolls that follow the following formats will be auto converted to roll bu
 
 For more complex rolls see the shortcuts section at the bottom of this page.
 
-### AoE Buttons
+#### AoE Buttons
 
 The following formats will be detected for Aoe roll buttons. If the words `[damage type] damage` eg. `lightning damage` come later in the same paragraph the damage type will be used for the AoE style.
 
