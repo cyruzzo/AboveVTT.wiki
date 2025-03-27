@@ -1,6 +1,8 @@
 ### Auto Formatting and detection
 For the following formatting much of it is done to automatically detect official formatting of stat blocks. Punctuation and space is often important for auto detection.
 
+If auto formatting is not wanted for a section you can find an `ignore AboveVTT auto formting` highlight/container in the formats->container menu.
+
 #### HP, AC, Initiative
 
 HP, AC and Initiative will be auto detected in the following formats the first time they are detected in a stat block.
