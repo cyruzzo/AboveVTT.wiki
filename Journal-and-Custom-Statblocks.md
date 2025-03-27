@@ -21,7 +21,7 @@ Attack and ability titles will be detected as the first 1 to 7 words followed by
 
 Abilities that have a recharge ability will detect the recharge in the following format.
 
-`Breath Weapon (Recharge 5-6)`
+`Breath Weapon (Recharge 5-6).`
 
 
 #### Attacks
