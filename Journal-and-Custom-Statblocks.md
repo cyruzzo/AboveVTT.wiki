@@ -150,14 +150,12 @@ You can prevent auto tooltips or other abovevtt formatting by highlighting text 
 
 #### Adding tooltips manually from the link tool
 
-You can add tooltips for various DDB items from the link tool. Enter the URL, text to display and select DDB Tooltip link in the class dropdown<br><br>
+You can add tooltips for various DDB items from the link tool. Enter the URL, text to display and select DDB Tooltip link in the class dropdown<br><br>Source book section links can also be tooltipped by clicking the link button found when hovering a section header in a book then copying the url in the url bar.<br><br>
 ![image](https://github.com/user-attachments/assets/d0b1bcc8-c104-4c35-bf24-4f370dcd9e8a)
 
 #### Adding links and tooltips to other existing notes
 
-After creating a note you can right click it and select copy note link. This will copy a shortcut you can paste into other notes or statblocks to create a tooltip/link for that note.<br><br>Source book section links can also be tooltipped by clicking the link button found when hovering a section header in a book then copying the url in the url bar.<br><br>
-
-
+After creating a note you can right click it and select copy note link. This will copy a shortcut you can paste into other notes or statblocks to create a tooltip/link for that note.<br><br>
 
 ![image](https://github.com/user-attachments/assets/1a78a0a4-8d61-4ac3-ada0-c8bf6ee2624f)
 
