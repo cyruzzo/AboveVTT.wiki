@@ -1,7 +1,10 @@
 ### Auto Formatting and detection
+
 For the following formatting much of it is done to automatically detect official formatting of stat blocks. Punctuation and space is often important for auto detection.
 
 If auto formatting is not wanted for a section you can find an `ignore AboveVTT auto formatting` highlight/container in the formats->container menu.
+
+***
 
 #### HP, AC, Initiative
 
@@ -17,6 +20,8 @@ These can also be manually set in formats -> abovevtt statblock stats if the aut
 
 `Initiative +4`
 
+***
+
 #### Abilities/Attacks
 
 Attack and ability titles will be detected as the first 1 to 7 words followed by a period. These will automatically be bolded and italicized.
@@ -29,6 +34,7 @@ Abilities that have a recharge ability will detect the recharge in the following
 
 `Breath Weapon (Recharge 6).`
 
+***
 
 #### Attacks
 
@@ -70,6 +76,8 @@ The following will automatically be italicized when found anywhere
 
 `Failure or Success:`
 
+***
+
 #### Roll Button detection
 
 Simple rolls that follow the following formats will be auto converted to roll buttons. If these rolls are in the same paragraph as an ability title they will roll with that title as the roll name. Damage type will be picked up if damage type follows a damage roll. 
@@ -90,6 +98,8 @@ Simple rolls that follow the following formats will be auto converted to roll bu
 
 For more complex rolls see the shortcuts section at the bottom of this page.
 
+***
+
 #### AoE Buttons
 
 The following formats will be detected for Aoe roll buttons. If the words `[damage type] damage` eg. `lightning damage` come later in the same paragraph the damage type will be used for the AoE style.
@@ -105,9 +115,11 @@ The following formats will be detected for Aoe roll buttons. If the words `[dama
 
 `#-foot-radius [shape]`
 
-
+***
 
 ### Tooltips and Shortcuts
+
+***
 
 #### Auto Spell tooltips
 
@@ -133,7 +145,7 @@ Spell names following - spells should be separated by `, `
 
 `# level (# slots):`
 
-
+***
 
 #### Auto tooltips
 
@@ -148,10 +160,14 @@ Some words will be have tooltips auto applied. They list as follows:
 
 You can prevent auto tooltips or other abovevtt formatting by highlighting text then select formats->containers->ignore abovevtt auto formating.
 
+***
+
 #### Adding tooltips manually from the link tool
 
 You can add tooltips for various DDB items from the link tool. Enter the URL, text to display and select DDB Tooltip link in the class dropdown<br><br>Source book section links can also be tooltipped by clicking the link button found when hovering a section header in a book then copying the url in the url bar.<br><br>
 ![image](https://github.com/user-attachments/assets/d0b1bcc8-c104-4c35-bf24-4f370dcd9e8a)
+
+***
 
 #### Adding links and tooltips to other existing notes
 
@@ -159,6 +175,7 @@ After creating a note you can right click it and select copy note link. This wil
 
 ![image](https://github.com/user-attachments/assets/1a78a0a4-8d61-4ac3-ada0-c8bf6ee2624f)
 
+***
 
 #### Journal Shortcuts
 
