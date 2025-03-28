@@ -55,7 +55,7 @@ Simple rolls that follow the following formats will be auto converted to roll bu
 | Type   | Roll Format|
 | -------- | ------- |
 | Rolls with d20 context menu | `+5`, `-5`, d20|
-| Roll with damage context menu | `1d6+10`, `1d6+10 fire damage`, `(1d6+4)`, `(1d6+4) fire damage`, `1d20-10` |
+| Roll with damage context menu | `1d6+10`, `1d6+10 fire damage`, `(1d6+4)`, `(1d6+4) fire damage`, `1d20-10`, `1d6` |
 | Rolls will send to context menu only | `d4`, `d6`, `d8`, `d10`, `d12`, `d100` |
 
 For more complex rolls see the shortcuts section at the bottom of this page.
