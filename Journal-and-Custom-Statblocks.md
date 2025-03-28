@@ -44,7 +44,7 @@ The follow will have auto formats applied
 | -------- | ------- |
 | Italics when following an attack title | `Melee Weapon Attack:`, `Melee Spell Attack:`, `Melee Attack Roll:`, `Ranged Weapon Attack:`, `Ranged Spell Attack:`, `Ranged Attack Roll:`, `Melee or Ranged Weapon Attack:`, `Melee or Ranged Spell Attack:`, `Melee or Ranged  Attack Roll:` |
 | Always Italicized | `Hit:`, `Hit or Miss:`, `Trigger:`, `Response:`, `Failure:`, `Success:`, `Success or Failure:`, `Failure or Success:` |
-| These words are bolded when they are at the start of a paragraph/line | `Senses`,`Gear`,`Skills`,`Damage Resistances`,`Damage Immunites`,`Damage Vulnerabilities`,`Condition Immunities`,`Languages`,`Proficiency Bonus`,`Saving Throws`,`Speed`,`Hit Points`,`HP`,`AC`,`Armor Class`,`Challenge`,`CR` |
+| These words are bolded when they are at the start of a paragraph/line. Some may require a number after them such as `Speed 30ft` as they are intended for the top of stat blocks | `Senses`,`Gear`,`Skills`,`Damage Resistances`,`Damage Immunites`,`Damage Vulnerabilities`,`Condition Immunities`,`Languages`,`Proficiency Bonus`,`Saving Throws`,`Speed`,`Hit Points`,`HP`,`AC`,`Armor Class`,`Challenge`,`CR` |
 
 ***
 
