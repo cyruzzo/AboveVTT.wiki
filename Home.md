@@ -13,4 +13,3 @@ Check out the sidebar for quick navigation 👉
 # Contribute
 - We accept bug reports and feature request via Discord or [Github Issues](https://github.com/cyruzzo/AboveVTT/issues)
 - We accept [Pull Requests](https://github.com/cyruzzo/AboveVTT/pulls) from anyone, but you should hop on the Discord and talk to us about it in the #dev-discussions room. If you'd like to submit code, we'd prefer that you [fork the project](https://github.com/cyruzzo/AboveVTT/fork) first.
-- We're trying to get to a stable 1.0 version so [these are the highest priorities](https://github.com/cyruzzo/AboveVTT/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.0)
