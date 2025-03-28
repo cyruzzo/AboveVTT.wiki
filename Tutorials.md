@@ -1,3 +1,12 @@
+Most of our up to date videos can be found on our youtube tutorial playlist here:
+
+https://www.youtube.com/watch?v=AaSClv4jSbk&list=PLW0tvNe3gIM00xQCReTWi8CPrXBJyDQmG
+
+
+
+
+Older/Archived Videos
+
 # Videos
 - [How to use AboveVTT](https://youtu.be/vCY9S8iUzS4) by NateMoonLife
 - [How to use scene folders](https://vimeo.com/717045269/21a2835857) by Stumpy
