@@ -36,45 +36,15 @@ Abilities that have a recharge ability will detect the recharge in the following
 
 ***
 
-#### Attacks
+#### Autoformat - bold / italics
 
-When following an ability title as above the following will automatically be italicized
+The follow will have auto formats applied
 
-`Melee Weapon Attack:`
-
-`Melee Spell Attack:`
-
-`Melee Attack Roll:`
-
-`Ranged Weapon Attack:`
-
-`Ranged Spell Attack:`
-
-`Ranged Attack Roll:`
-
-`Melee or Ranged Weapon Attack:`
-
-`Melee or Ranged Spell Attack:`
-
-`Melee or Ranged  Attack Roll:`
-
-The following will automatically be italicized when found anywhere
-
-`Hit:`
-
-`Hit or Miss:`
-
-`Trigger:`
-
-`Response:`
-
-`Failure:`
-
-`Success:`
-
-`Success or Failure:`
-
-`Failure or Success:`
+| Type   | Phrases/Words|
+| -------- | ------- |
+| Italics when following an attack title | `Melee Weapon Attack:`, `Melee Spell Attack:`, `Melee Attack Roll:`, `Ranged Weapon Attack:`, `Ranged Spell Attack:`, `Ranged Attack Roll:`, `Melee or Ranged Weapon Attack:`, `Melee or Ranged Spell Attack:`, `Melee or Ranged  Attack Roll:` |
+| Always Italicized | `Hit:`, `Hit or Miss:`, `Trigger:`, `Response:`, `Failure:`, `Success:`, `Success or Failure:`, `Failure or Success:` |
+| These words are bolded when they are at the start of a paragraph/line | `Senses`,`Gear`,`Skills`,`Damage Resistances`,`Damage Immunites`,`Damage Vulnerabilities`,`Condition Immunities`,`Languages`,`Proficiency Bonus`,`Saving Throws`,`Speed`,`Hit Points`,`HP`,`AC`,`Armor Class`,`Challenge`,`CR` |
 
 ***
 
@@ -82,19 +52,10 @@ The following will automatically be italicized when found anywhere
 
 Simple rolls that follow the following formats will be auto converted to roll buttons. If these rolls are in the same paragraph as an ability title they will roll with that title as the roll name. Damage type will be picked up if damage type follows a damage roll. 
 
-`+5` : will roll a d20+5
-
-`-5`
-
-`1d6+10`
-
-`1d6+10 fire damage`
-
-`1d20-10`
-
-`(1d6+4)`
-
-`(1d6+4) fire damage`
+| Type   | Roll Format|
+| -------- | ------- |
+| Rolls with d20 context menu | `+5`, `-5`|
+| Roll with damage context menu | `1d6+10`, `1d6+10 fire damage`, `(1d6+4)`, `(1d6+4) fire damage`, `1d20-10`, `d6`, `d100` |
 
 For more complex rolls see the shortcuts section at the bottom of this page.
 
