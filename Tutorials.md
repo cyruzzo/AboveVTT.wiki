@@ -1,20 +1,21 @@
+# Videos
+
 Most of our up to date videos can be found on our youtube tutorial playlist here:
 
 https://www.youtube.com/watch?v=AaSClv4jSbk&list=PLW0tvNe3gIM00xQCReTWi8CPrXBJyDQmG
 
-
+***
 
 
 Older/Archived Videos
 
-# Videos
+
 - [How to use AboveVTT](https://youtu.be/vCY9S8iUzS4) by NateMoonLife
 - [How to use scene folders](https://vimeo.com/717045269/21a2835857) by Stumpy
 - [How to stream dice rolls](https://vimeo.com/717086839/2f2dd7a03e) by Stumpy
 - [The player experience](https://vimeo.com/717089106/bb0240af9a) by Stumpy
 - [Setting Up Hex Grids in AboveVTT](https://www.youtube.com/watch?v=LAnTAUPprWo) by AllThingsSeraph
 
-# Bite-sized videos
 - [DM UI Overview](https://vimeo.com/717670344/bc7176fcf1) by Stumpy
 - [Player UI Overview](https://vimeo.com/717672715/c376e0c809) by Stumpy
 - [Dice Streaming](https://vimeo.com/717086839/2f2dd7a03e) by Stumpy
