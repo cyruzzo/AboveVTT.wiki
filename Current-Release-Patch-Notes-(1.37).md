@@ -3,7 +3,7 @@
 
 ## Journal/Notes 
 
-* QoL - for inserting tables in notes use table dialog instead of grid
+* QoL - for inserting tables in notes use table dialog instead of grid to allow more flexibility
 * QoL - detect dropbox/google drive site embeds in journal and adjust link when possible for viewing pdf or other file types
 * QoL - add journal note map pins via [pin label=display text id=id]
 * QoL - add embed flag to [note] tags eg. [note embed] [/note] to directly add note text
