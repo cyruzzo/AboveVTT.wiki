@@ -1,3 +1,16 @@
+#1.37 Hotfix 
+
+This is still awaiting store approvals. Can be found here https://github.com/cyruzzo/AboveVTT/releases for manual install.
+
+## Bug Fixes 🛠
+
+Fix - issue where players fail to load in if darkness = 0, there are no walls, and a player token is not detected
+Fix - issue where vision is attempted to be checked before scene map load
+Fix - issue with finding subfolders full path, fixes issues with place tokens and other place subfolder paths are used
+Fix - issue with player tokens having their name set to the folder name until next token update/refresh
+Fix - issue with scenes that have vision disabled not displaying tokens to players
+
+
 # 1.37 Patch notes
 
 
