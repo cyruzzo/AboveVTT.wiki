@@ -30,10 +30,9 @@
 * QoL - allow individual defaults to be set per image for tokens
 * QoL - allow duplicating tokens in 'My Tokens'
 * QoL - add 'Copy to My Tokens' option for open5e
-* QoL - adjust hover for ui buttons for touch screens so it doesn't get stuck
-* QoL - add an option to send quick roll menu results to gamelog
 * QoL - improve open5e search and limit results to 10 like DDB;
 * QoL - allow sub folders in players folder
+* QoL - add an option to send quick roll menu results to gamelog
 
 ## Player Sheets
 
@@ -52,6 +51,7 @@
 
 * Fix - issue with copy paste tokens keybind on mac
 * Fix - several issues with combat tracker not behaving as expected especially with combat groups
+* Fix - adjust hover for ui buttons for touch screens so it doesn't get stuck
 * Fix - rename aoe ice -> cold so that our aoe buttons pick up damage type correctly.
 * Fix - issue with undefined peer token dragging causing error if stream cursor/ruler not enabled
 * Fix - issue with concentration/ritual icon on spells sent to gamelog due to ddb class changes
