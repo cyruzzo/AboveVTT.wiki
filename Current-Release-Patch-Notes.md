@@ -1,4 +1,4 @@
-#1.37 Hotfix 
+# 1.37 Hotfix 
 
 This is still awaiting store approvals. Can be found here https://github.com/cyruzzo/AboveVTT/releases for manual install.
 
