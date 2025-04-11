@@ -1,7 +1,5 @@
 # 1.37.1 Hotfix 
 
-This is still awaiting store approvals so is not live yet. Can be downloaded here https://github.com/cyruzzo/AboveVTT/releases/download/1.37.1/AboveVTT-1.37.1.zip for manual install.
-
 ## Bug Fixes 🛠
 
 * Fix - issue where players fail to load in if darkness = 0, there are no walls, and a player token is not found in TOKEN_OBJECTS
