@@ -40,6 +40,8 @@ These accept roll commands as if they started with `/r ` (see [Dice Rolling Comm
 ## Other Changes
 
 * QoL - add more custom condition options, allow emojis/symbols to work from the emoji menu
+![Emoji custom conditions](https://github.com/user-attachments/assets/65fb429a-8336-47c2-a108-69a2890ce91a)
+
 * QoL - Adjust conditions to alternate sides so that if there are more than 6 they are evenly distributed right/left
 * QoL - add copy audio playlist option
 * QoL - add resistance button to quick rolls
