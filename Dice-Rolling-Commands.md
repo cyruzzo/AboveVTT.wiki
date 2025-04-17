@@ -68,6 +68,8 @@ If you include multiple operators, they will be processed in this order regardle
 
 For example, `/r 2d20kh1ro<3` and `/r 2d20ro<3kh1` are identical functions.
 
+`min` will adjust the final value regardless of order.
+
 ### More Examples!
 - `/r 1d12 Toll the Dead:Damage`
 - `/hit 2d20kh1+DEX Shortsword`
