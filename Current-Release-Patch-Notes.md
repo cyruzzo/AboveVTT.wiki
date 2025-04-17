@@ -23,10 +23,16 @@
 
 ## Roll QoL Adjustments
 
-* QoL - Add `min` to dice commands eg. `1d20min10`
 * QoL - Add custom rolls for 8 & 9 key by @jeffsenn
 * QoL - Allow customizing other numkey roll buttons, add auto roll option
+
+![image](https://github.com/user-attachments/assets/8d5a858f-5b8b-4564-afa5-98978cc435f5)
+
 * QoL - Add pin to sheet option for roll buff/debuffs
+
+![pinBuffs](https://github.com/user-attachments/assets/78ab779a-e132-4acb-987b-a5d78265398f)
+
+* QoL - Add `min` to dice commands eg. `1d20min10`
 * QoL - Rage buff will auto add advantage to str checks and saves
 * Add trance of order, reliable talent and great weapon fighting feat to roll buffs
 
