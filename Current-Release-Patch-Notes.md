@@ -24,7 +24,8 @@
 ## Roll QoL Adjustments
 
 * QoL - Add custom rolls for 8 & 9 key by @jeffsenn
-* QoL - Allow customizing other numkey roll buttons, add auto roll option
+* QoL - Allow customizing other numkey roll buttons, add auto roll option.
+
 These accept roll commands as if they started with `/r ` (see [Dice Rolling Commands](https://github.com/cyruzzo/AboveVTT/wiki/Dice-Rolling-Commands) for more info)
 ![image](https://github.com/user-attachments/assets/8d5a858f-5b8b-4564-afa5-98978cc435f5)
 
