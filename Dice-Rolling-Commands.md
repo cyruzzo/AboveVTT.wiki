@@ -56,6 +56,10 @@ If you want to automatically reroll dice, use `ro` followed by the condition for
 
 When you include the reroll once operator, we actually roll twice the amount of dice necessary, then drop anything that needs to be rerolled. This is to save time and processing. For example, if you roll `/2d20ro<10`, we will roll `4d20`. Now, let's say you get these results [2, 14, 7, 18]. The actual roll is [2, 14], and the reroll alternatives are [7, 18]. The first 2 is less than 10 and would be rerolled so we just drop that from our list of results. The results being used are now [14, 7, 18]. The 14 is not less than 10 so we keep that result. Since we only had to reroll one of the results, we drop the last item in the list. Our final results are now [14, 7] which totals 21.
 
+### Minimum roll
+If you want to set a minimum value for the die roll, use `min` followed by the minimum number. For example, if you want a minimum of 3 for Great Weapon Fighting (2024), you would do this `/r 1d20min3`. 
+
+
 ### Order of operations
 If you include multiple operators, they will be processed in this order regardless of the order that you specify them. 
 1. `ro`
