@@ -1,4 +1,4 @@
-# Patch 1.38 (awaiting store approvals)
+# Patch 1.38 (awaiting store approvals [Download Zip](https://github.com/cyruzzo/AboveVTT/releases/download/1.38/AboveVTT-1.38.zip) for manual install if wanted before then)
 
 ## Bug Fixes 🛠
 
