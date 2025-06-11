@@ -1,4 +1,5 @@
-# Patch 1.39
+# Patch 1.39 
+(awaiting store approval can be downloaded manually from https://github.com/cyruzzo/AboveVTT/releases/tag/1.39 if you'd like it sooner)
 
 ## New Features
 
