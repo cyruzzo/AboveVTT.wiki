@@ -29,7 +29,8 @@
 * Fix - issue with custom stat block highlight styling being visible outside the editor
 * Fix - issue with statblock hp/ac bold failing if custom highlight was used
 * Fix - issue where character builder sheet button would load into abovevtt even if entering edit mode from outside abovevtt
-* Fix - always show token name on mobile; Fix - issue with token menu dropdown menus on mobile;
+* Fix - always show token name on mobile
+* Fix - issue with token menu dropdown menus on mobile
 * Fix - issue with undefined roll bonus in quick roll menu
 * Fix - quick rolls setting all damage minimum to 1 instead of just half/resisted damage and failing to apply or remove conditions when heal is selected
 * Fix - issue where player changing their avatar image wasn't updating the token if no custom image is set
@@ -60,8 +61,8 @@
 * Add Pass without a trace to roll buffs
 * Add CR auto detect and highlight for custom stat blocks for use with the in app encounters
 * Scene Data - doip gnomengarde adjustments
-* Scene Data - update 3.1 and 3.3 (2024) from pbtso by Grimshok; 
-* Scene Data - GoS 3.1 by Herodragon33; 
+* Scene Data - update 3.1 and 3.3 (2024) from pbtso by Grimshok
+* Scene Data - GoS 3.1 by Herodragon33
 * Scene Data - OTTG Sunken Town by natemoonlife
 * Scene data - several scenes from hgtmh1, dilct, uhlh, gotsf, gos, hbtd; By WhoctorDo and Herodragon33
 * Performance - improve performance of upscaled/large 'no constraints' tokens
