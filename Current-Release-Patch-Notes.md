@@ -4,6 +4,7 @@
 ## New Features
 
 * Add the ability to build encounters in app using 2014 or 2024 rules.
+![Encounter-folder](https://github.com/user-attachments/assets/19880ccc-6313-44ef-a0b2-8feae19269f1)
 
 
 ## Bug Fixes 🛠
