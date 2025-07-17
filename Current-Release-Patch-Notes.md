@@ -1,69 +1,37 @@
-# Patch 1.39 
-(awaiting store approval can be downloaded manually from https://github.com/cyruzzo/AboveVTT/releases/tag/1.39 if you'd like it sooner)
-
-## New Features
-
-* Add the ability to build encounters in app using 2014 or 2024 rules.
-![Encounter-folder](https://github.com/user-attachments/assets/19880ccc-6313-44ef-a0b2-8feae19269f1)
-
+# Patch 1.40 
+(awaiting store approval can be downloaded manually from https://github.com/cyruzzo/AboveVTT/releases/tag/1.40 if you'd like it sooner)
 
 ## Bug Fixes 🛠
-
-* Fix - attempt at fixing the bugged encounter issue
-* Fix - issue with combat settings hover text going outside container
-* Fix - player sided journal collapse/expand buttons being white icons on white background
-* Fix - issue with ruler fadeout sometimes flashing the ruler while dragging a token
-* Fix - issue where token notes setting sharing to something other than all players wasn't working as intended
-* Fix - issue where token notes wouldn't appear on a token for players on first connection sync
-* Fix - issue where text hidden setting isn't saved between text draws
-* Fix - don't check vision of AoE tokens even with selected token vision enabled 
-* Fix - issue where at edge of darkness aoe tokens may be visible from inside 
-* Fix - when dragging groups with snap to grid on, always snap the same distance for each token.
-* Fix - issue where sidebar and sheet snippets aren't being scanned for roll buttons
-* Fix - issue with cantrips not being detected in the spellcasting template for custom statblocks
-* Fix - issue with some stat blocks that have recharge buttons on abilities erroring on matching for button replacement
-* Fix - copied 2014 token statblocks should correct identify stat rolls as checks instead of to hit
-* Fix - character sheet infinite loop if a bad roll command was added to a note field
-* Fix - issue where token deleted mid drag will be re-placed for others when stopping drag, causing errors on the end of the dragging player
-* Fix - issue with using erase area on door types not retaining hidden icon or line width settings
-* Fix - issue with custom stat block format preventing statblock from openning if missing a space between roll button and skill 
-* Fix - issue with custom stat block highlight styling being visible outside the editor
-* Fix - issue with statblock hp/ac bold failing if custom highlight was used
-* Fix - issue where character builder sheet button would load into abovevtt even if entering edit mode from outside abovevtt
-* Fix - always show token name on mobile
-* Fix - issue with token menu dropdown menus on mobile
-* Fix - issue with undefined roll bonus in quick roll menu
-* Fix - quick rolls setting all damage minimum to 1 instead of just half/resisted damage and failing to apply or remove conditions when heal is selected
-* Fix - issue where player changing their avatar image wasn't updating the token if no custom image is set
-* Fix - issue where clicking a PC in the players folder wouldn't open their sheet
-* Fix - issue with resistance button in quick roll menu popout
-* Fix - issue with shared vision token default option not saving when adjusted
-* Fix - issue where token vision/light wasn't being updated when adjusting the scene setting to disable token vision/light 
-* Fix - issue where if the inner light radius is 0, outer light radius wouldn't function
-* Fix - spelling error in token prefix options dictionary (old-fashined -> old-fashioned)
-* Fix - issue where sometimes collapsed journal folders would not hide folders inside it
-* Fix - issue where below darkness tokens could slowly move out of alignment after several movements
-* Fix - Add missing format for one-shot wonders to allow scene importing
-* Fix - Add error catch for failing to fetch items that dont exist on DDB
-
+* Fix - issue where player/monster names were not added to minimized sheet titles; Fix - issue where scene previews aren't displaying on click
+* Fix - issue where disabling selected token vision toggle while having a token selected doesn't reveal doors for DM
+* Fix - issue with player sheet aoe button type detection for some spells due to class changes; 
+* Fix - more spelling issues in token prefix dictionary
+* Fix - issue with homebrew items send to gamelog not functioning
+* Fix - error when image undefined for monster statblocks 
+* Fix - issue with ability buttons when font size is adjusted in a custom statblock
+* Fix - issue with color picker layout in some locations (eg. preset auras)
+* Fix - issue with fog brush leaving small outline for dm when adding fog on top of existing fog
+* Fix - issue with updating pc before pc object exists
+* Fix - issue where players could drag restricted access tokens that are not grouped if selected
+* Fix - issue with storing extra pc data
+* Fix - issue with dice roll buttons that include text on the player sheet
+* Fix - issue with combat tracker reset button
+* Fix - issue with player accessible stats conflicting with other hp setting on player tokens 
+* Fix - issue where 'player accessible stats' option appeared in pc token setting default options
+* Fix - context menu and gamelog display issue with roll butto with text formated as 'd6' or other rolls with 0 as the modifier 
+* Fix - issue with leading zeros for constants in dice formula
+* Fix - issue with multiple option values
+* Fix - error caused by undefined note title
 
 ## Other Changes
+* Add a basic carousel option for combat tracker
+![carosel-ct](https://github.com/user-attachments/assets/2bec58ff-c082-4f33-9a46-fd17c4b5038e)
+* QoL - token menu adjustments to make setting up tokens faster (merge most of token adjustments/options, move some settings to main panel)
+![token-context-changes](https://github.com/user-attachments/assets/8724b38f-c18d-427b-b71e-dd1ffffd0bcb)
+* QoL - add button to create token note shared with players by default
+* Attempt at reducing the frequency of the reconnect needed popup - should only occur if it fails to reconnect within a few seconds of disconnect.
+* Performance - minor memory reduction for player view; 
+* Performance - reduce files loaded on campaign page/popout gamelog to speed up loading on those pages
+* Performance - improve performance when 'vision check while moving tokens' is enabled
+* Scene Data - 3 scenes from where evil lies scene data by Disil
 
-* Adjust numkey subtract dice formula from ctrl/⌘ + # -> shift+# to stop breaking browser tab browsing
-* QoL - Add shortcut to whisper dm '/dm'
-* QoL - 5-10-5 ruler will display the shortest possible route length when measuring directly to a square (does not check if walls, objects, creatures block that route); Thanks to Wyrmwood for example code
-* QoL - add ctrl(mod on mac)/shift hotkeys to multi select when selecting scenes/tokens to reorder
-* QoL - add always show elevation button (shift+e hotkey)
-* QoL - adjust journal margins slightly to make it easier to tell what is inside the folders 
-* QoL - add right click option to note block send to gamelog buttons for whispering individual users
-* QoL - Close DM tab if already open in the same browser when joining as DM, this is to prevent database saving issues and hopefully should reduce/prevent bugged encounters
-* QoL - add delete confirmation to token notes and custom stat blocks
-* Revert adjustments to calculate square grid distance as it breaks large creatures.
-* Add Pass without a trace to roll buffs
-* Add CR auto detect and highlight for custom stat blocks for use with the in app encounters
-* Scene Data - doip gnomengarde adjustments
-* Scene Data - update 3.1 and 3.3 (2024) from pbtso by Grimshok
-* Scene Data - GoS 3.1 by Herodragon33
-* Scene Data - OTTG Sunken Town by natemoonlife
-* Scene data - several scenes from hgtmh1, dilct, uhlh, gotsf, gos, hbtd; By WhoctorDo and Herodragon33
-* Performance - improve performance of upscaled/large 'no constraints' tokens
