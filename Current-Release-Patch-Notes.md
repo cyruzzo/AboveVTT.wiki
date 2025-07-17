@@ -25,8 +25,11 @@
 
 ## Other Changes
 * Add a basic carousel option for combat tracker
+
 ![carosel-ct](https://github.com/user-attachments/assets/2bec58ff-c082-4f33-9a46-fd17c4b5038e)
+
 * QoL - token menu adjustments to make setting up tokens faster (merge most of token adjustments/options, move some settings to main panel)
+
 ![token-context-changes](https://github.com/user-attachments/assets/8724b38f-c18d-427b-b71e-dd1ffffd0bcb)
 * QoL - add button to create token note shared with players by default
 * Attempt at reducing the frequency of the reconnect needed popup - should only occur if it fails to reconnect within a few seconds of disconnect.
