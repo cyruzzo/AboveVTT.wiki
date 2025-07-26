@@ -1,5 +1,5 @@
 # Patch 1.40 
-(awaiting store approval can be downloaded manually from https://github.com/cyruzzo/AboveVTT/releases/tag/1.40 if you'd like it sooner)
+
 
 ## Bug Fixes 🛠
 * Fix - issue where player/monster names were not added to minimized sheet titles; Fix - issue where scene previews aren't displaying on click
