@@ -59,7 +59,11 @@
 
 
 * Add tool to edit wall end points
-    * While editing wall points ctrl+a to select all wall points, ctrl+c copy them to clipboard, ctrl+v to paste; delete will delete any wall with a selected point
+    * `ctrl+a` to select all wall points
+    * `ctrl+c` copy them to clipboard, `ctrl+v` to paste
+    * `delete` will delete any wall with a selected point
+    * `hold shift` while selected wall points to add them to already selected group
+    * `hold shift` while dragging a point to scale selected walls
 
 ![wall edit](https://github.com/user-attachments/assets/f89497b6-af6e-4c85-bc91-7144fd2a5f19)
 
