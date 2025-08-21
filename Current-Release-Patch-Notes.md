@@ -1,40 +1,81 @@
-# Patch 1.40 
+#Patch 1.41
+
+### Bug Fixes 🛠
+
+* Fix - issue with door/window light when scale changes; 
+* Fix - issue with templates saving style information that isn't necessary potentially causing statblocks to go over character limit
+* Fix - issue with place tokens from editted root directory folders due to path issues
+* Fix - issue with button highlight making icon hard to see
+* Fix - issue with door light not granting vision; 
+* Fix - issue with loading scenes when swapped too quickly, implement a queue to prevent freeze ups during load
+* Fix - issue where drawn line of sight light wouldn't always update when making new walls or clearing all walls
+* Fix - issue where token note icon wouldn't always correctly display after creation/deletion; Fix - issue with token note status syncing to online players
+* Fix - issue with paste location of tokens and walls
+* Fix - minor layout issue with scene panel when a smaller window
+* Fix - curtains should only show their light when openned
+* Fix - issue where homebrew monsters added to the collection aren't displaying when accessible content filter is checked
+* Fix - issue where darkness wouldn't reset to being visible after running the grid wizard
+* Fix - issue where when using the grid wizard scene updates weren't sent to players pulled off the main player scene
+* Fix - issue where condition icons would be out of position after map changes
+* Fix - issue for links created with the link tool were still being overridden by auto replace; Fix - issue where notes weren't moving behind other windows; Fix - issue with condition icons sometimes being out of position
+* Fix - issue with condition counter and 'reaction used' not adjusting in the combat tracker, adjust it's font size to be a bit larger to it's more readable
+* Fix - issue with numkey settings flyout; QoL - Move token and scene settings into the main settings menu to reduce space used
+* Fix - move player character sheet above elements like the carousel
+* Fix - issue where duplicating a token made in AboveVTT still linked some properties to the original; 
+* Fix - issue where dropping a token was running more than 1 vision check
+* Fix - issues with selected token vision displaying incorrectly or when it shouldn't
+* Fix - issue where 'send to everyone' button was not added to rolls if other rolls came in too quickly
+* Fix - issue with crashing on a scene with many token lights
+* Fix - issue where token options sidebar flyout would refresh unless sidebar was closed 
+* Fix - issue with pc temp hp changes not being shown; 
+* Fix - an issue with player image changing unexpectedly
+* Fix - issue with more then 10 tokens loading; 
+* Fix - issue dragging out a specific image for players should override synced data 
+* Fix - issue with split party images not always being visible
+* Fix - issue with sourcebook backgrounds in iframes
+* Fix - issue with player data not updating correctly
+
+### Performance 
+
+* Performance - fix another performance issue with selected token vision
+* Performance - issue where scene import container was being retained in memory
+* Performance - stop rechecking clipping path if tokens haven't moved 
+* Performance - more token dragging performance adjustments
+* Performance - only load scene data once using the source import
+* Performance - improve vision checks by reusing the same elements rather then creating new ones 
 
 
-## Bug Fixes 🛠
-* Fix - issue where player/monster names were not added to minimized sheet titles; Fix - issue where scene previews aren't displaying on click
-* Fix - issue where disabling selected token vision toggle while having a token selected doesn't reveal doors for DM
-* Fix - issue with player sheet aoe button type detection for some spells due to class changes; 
-* Fix - more spelling issues in token prefix dictionary
-* Fix - issue with homebrew items send to gamelog not functioning
-* Fix - error when image undefined for monster statblocks 
-* Fix - issue with ability buttons when font size is adjusted in a custom statblock
-* Fix - issue with color picker layout in some locations (eg. preset auras)
-* Fix - issue with fog brush leaving small outline for dm when adding fog on top of existing fog
-* Fix - issue with updating pc before pc object exists
-* Fix - issue where players could drag restricted access tokens that are not grouped if selected
-* Fix - issue with storing extra pc data
-* Fix - issue with dice roll buttons that include text on the player sheet
-* Fix - issue with combat tracker reset button
-* Fix - issue with player accessible stats conflicting with other hp setting on player tokens 
-* Fix - issue where 'player accessible stats' option appeared in pc token setting default options
-* Fix - context menu and gamelog display issue with roll butto with text formated as 'd6' or other rolls with 0 as the modifier 
-* Fix - issue with leading zeros for constants in dice formula
-* Fix - issue with multiple option values
-* Fix - error caused by undefined note title
+### New Features
 
-## Other Changes
-* Add a basic carousel option for combat tracker
+* Adds cross scene portal option
+* Add 'object walls' that require 2 walls in a line before vision is blocked, useful for objects you want your players to see but not see past
+* Add tool to edit wall end points
+    * While editing wall points ctrl+c copy them to clipboard, ctrl+v to paste; delete will delete any wall with a selected point
+* Add combat tracker option to auto group by stat block
+* Add Grid Brush to manual fog for both square and hex
+* Add audio token option for drawing polygon audio areas
+* Add weather overlay option for scenes
+* Add option to create scene notes in scene context menu by @Drenam1
 
-![carosel-ct](https://github.com/user-attachments/assets/2bec58ff-c082-4f33-9a46-fd17c4b5038e)
+### Other Changes
 
-* QoL - token menu adjustments to make setting up tokens faster (merge most of token adjustments/options, move some settings to main panel)
 
-![token-context-changes](https://github.com/user-attachments/assets/8724b38f-c18d-427b-b71e-dd1ffffd0bcb)
-* QoL - add button to create token note shared with players by default
-* Attempt at reducing the frequency of the reconnect needed popup - should only occur if it fails to reconnect within a few seconds of disconnect.
-* Performance - minor memory reduction for player view; 
-* Performance - reduce files loaded on campaign page/popout gamelog to speed up loading on those pages
-* Performance - improve performance when 'vision check while moving tokens' is enabled
-* Scene Data - 3 scenes from where evil lies scene data by Disil
 
+* QoL - add option to auto roll crits for monster ability title multirolls
+* QoL - allow 'n' hotkey (dm next turn) to end turn for players; Allow players to see next turn carousel arrow when the end turn button is enabled
+* QoL - add send to everyone button to non-ddb dice rolls
+* QoL - disable right click context menu in the areas around the map when dragging the map
+* QoL - add scene default options
+* QoL - better hex grid snapping
+* QoL - improve arrow key movement for hexes
+* QoL - remove redundant source book link type;
+* QoL - add loading indicator to grid wizard, remove unnecessary code/token loop from wizard scene load
+* QoL - auto generate note tokens if compendium book has map with location markers
+* QoL - add quicker reconnect to DDB websocket
+* QoL - Add DDB dice to campaign page and load DM there, this way we no longer require an encounter slot
+* QoL - sort journal source input menu fully alphabetically instead of split by type; Add loading indicator when one is selected
+* QoL - add button to share journal folders/notes to listing
+* QoL - add indicator to the brush tool in all menus
+* QoL - Move under darkness drawings beneath under darkness tokens
+* QoL - update player token on map when player token defaults are set
+* QoL - add slight delay between switching token sub menus on hover to prevent accidental switching when dragging over to the flyout
