@@ -49,19 +49,45 @@
 ### New Features
 
 * Adds cross scene portal option
+
+![cross Scene gif](https://github.com/user-attachments/assets/24b401ac-26cb-45fa-9e2f-0551cd4e8ecf)
+
+
 * Add 'object walls' that require 2 walls in a line before vision is blocked, useful for objects you want your players to see but not see past
+
+![obeject wall](https://github.com/user-attachments/assets/b0b4b01a-f636-4ded-b355-9f0f59fc3b45)
+
+
 * Add tool to edit wall end points
-    * While editing wall points ctrl+c copy them to clipboard, ctrl+v to paste; delete will delete any wall with a selected point
-* Add combat tracker option to auto group by stat block
+    * While editing wall points ctrl+a to select all wall points, ctrl+c copy them to clipboard, ctrl+v to paste; delete will delete any wall with a selected point
+
+![wall edit](https://github.com/user-attachments/assets/f89497b6-af6e-4c85-bc91-7144fd2a5f19)
+
+
 * Add Grid Brush to manual fog for both square and hex
+
+![grid brush](https://github.com/user-attachments/assets/3acd7d25-cafe-49f4-a730-0f404756aab9)
+
 * Add audio token option for drawing polygon audio areas
+
+![audio poly](https://github.com/user-attachments/assets/03ac608f-1b61-4fe2-aaff-284b84f07888)
+
+
 * Add weather overlay option for scenes
+
+![weater](https://github.com/user-attachments/assets/fc8aa57f-1072-4ec7-8f59-028866625a84)
+
+
+
 * Add option to create scene notes in scene context menu by @Drenam1
+
+![scene notes](https://github.com/user-attachments/assets/f7ec0b9a-d70f-401a-a650-41deca662848)
+
 
 ### Other Changes
 
 
-
+* QoL - Add combat tracker option to auto group by stat block
 * QoL - add option to auto roll crits for monster ability title multirolls
 * QoL - allow 'n' hotkey (dm next turn) to end turn for players; Allow players to see next turn carousel arrow when the end turn button is enabled
 * QoL - add send to everyone button to non-ddb dice rolls
