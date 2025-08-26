@@ -35,6 +35,7 @@
 * Fix - issue with split party images not always being visible
 * Fix - issue with sourcebook backgrounds in iframes
 * Fix - issue with player data not updating correctly
+* Fix - issue with tokens reverting to their original image if in the combat tracker
 
 ### Performance 
 
