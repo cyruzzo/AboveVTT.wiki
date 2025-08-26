@@ -1,5 +1,5 @@
 # Patch 1.41
-(awaiting store approval can be downloaded manually from https://github.com/cyruzzo/AboveVTT/releases/tag/1.41 if you'd like it sooner)
+
 
 ### Bug Fixes 🛠
 
