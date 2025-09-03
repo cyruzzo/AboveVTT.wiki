@@ -4,7 +4,7 @@
 Bug Fixes 🛠
 
 * Fix - issue where shift+e would also trigger the e hotkey
-* Fix - issue with tokens reverting to their original image
+* Fix - issue with player tokens reverting to their original image
 * Fix - issue with monster filters applying correct when adjusting in avtt
 * Fix - issue when sharing a folder it doesn't send the notes inside it to players until refresh
 * Fix - issue with token/audio panel search bar expanding outside window; Add back clear X for search inputs
