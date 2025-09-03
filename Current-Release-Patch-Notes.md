@@ -1,5 +1,5 @@
 # Patch 1.42
-(Waiting on store approvals, you can find it [here](https://github.com/cyruzzo/AboveVTT/releases/tag/1.42) if you want to download it early)
+
 
 Bug Fixes 🛠
 
