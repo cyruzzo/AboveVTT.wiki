@@ -9,21 +9,28 @@ Bug Fixes 🛠
 * Fix - issue when sharing a folder it doesn't send the notes inside it to players until refresh
 * Fix - issue with token/audio panel search bar expanding outside window; Add back clear X for search inputs
 * Fix - issue with note layout of containers
-* Fix - snapping to grid squares should be more accurate again; Fix - issue with token image offsets not staying consistent between different scene scales.
+* Fix - snapping to grid squares should be more accurate again 
+* Fix - issue with token image offsets not staying consistent between different scene scales.
 * Fix - issue with avtt encounter folders not being filled
-* Fix - serveral issues with disabled vision on tokens and scenes; Fix - issues with notes stat block template layouts
+* Fix - serveral issues with disabled vision on tokens and scenes
+* Fix - issues with notes stat block template layouts
 * Fix - issues with sharing journals with individual players
 * Fix - issue with character sheets crashing when adding items to sheets due to class changes
+* Fix - issue with touch events on mobile for DM
 
 Other Changes
 
 * Performance - improve token in fog/los check
 * Performance - default door types vision to off for minor performance improvement
-* QoL - pan camera to exit portal for cross scene portals; Fix - issue with touch events on mobile for DM
-* QoL - select tokens after moving through cross scene portals; QoL - token should snap to portal location if it already exists; Scene Data - more scene data for WEL by Disil
+
+* QoL - pan camera to exit portal for cross scene portals; 
+* QoL - select tokens after moving through cross scene portals 
+* QoL - token should snap to portal location if it already exists; 
 * QoL - allow copying to 'My Tokens' from AboveVTT and D&D Beyond token folders
 * QoL - add option for bloodied condition instead of just aura option
 * QoL - rename 'Fetch Monster Statblocks' to 'Fallback Monster Statblocks'
+
+* Scene Data - more scene data for WEL by Disil
 
 
 
