@@ -22,14 +22,12 @@ Other Changes
 
 * Performance - improve token in fog/los check
 * Performance - default door types vision to off for minor performance improvement
-
 * QoL - pan camera to exit portal for cross scene portals; 
 * QoL - select tokens after moving through cross scene portals 
 * QoL - token should snap to portal location if it already exists; 
 * QoL - allow copying to 'My Tokens' from AboveVTT and D&D Beyond token folders
 * QoL - add option for bloodied condition instead of just aura option
 * QoL - rename 'Fetch Monster Statblocks' to 'Fallback Monster Statblocks'
-
 * Scene Data - more scene data for WEL by Disil
 
 
