@@ -1,5 +1,4 @@
 # Patch 1.43 - hotfix for inventory management issue
-(awaiting store approval)
 
 Bug Fixes 🛠
 
