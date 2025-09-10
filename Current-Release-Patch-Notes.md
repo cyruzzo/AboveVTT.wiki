@@ -1,4 +1,29 @@
-# Patch 1.42
+# Patch 1.43 - hotfix for inventory management issue
+(awaiting store approval)
+
+Bug Fixes 🛠
+
+* Fix - issue with tokens reappearing after deleted if in a combat group.
+* Fix - issue with double damage buttons in chat due to multiple websocket connections
+* Fix - issue with privacy selection on character sheet outside avtt
+* Fix - issue with character privacy radio buttons layout in avtt
+* Fix - issue where sending quick roll results to gamelog players could see names they shouldn't
+* Fix - issue with popout gamelog not displaying avtt messages
+* Fix - issue with players setting/removing conditions on their token from the token menu
+* Fix - issue with journal editor not filling window
+* Fix - issue where buttons like moving inventory didn't work in the sidebar outside abovevtt
+* Fix - issue with folder share menu not appearing for some folders 
+* Fix - issue with shared notes displaying to all users instead of just the one selected
+* Fix - issue with audio progress bar not showing its current time correctly on initial load/playlist swap
+
+Other Changes
+
+* QoL - Add cross fade option for audio
+* QoL - make it so you can click and drag audio progress bar
+* QoL - save the playlist/soundboard type setting
+* QoL - for notes, hitting enter on an empty line in a container will break out of most containers (shift enter remains unchanged)
+
+# Patch 1.42 - hotfix for player sheet crash
 
 
 Bug Fixes 🛠
