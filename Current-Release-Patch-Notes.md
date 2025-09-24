@@ -20,7 +20,7 @@ Bug Fixes 🛠
 
 Other Changes
 
-* QoL - remove the initial / when using / before <br/> (or other html tags) in player sheet action/item notes
+* QoL - remove the initial `/` when using `/` before `<br/>` (or other html tags) in player sheet action/item notes
 * QoL - add red/green colorblind text option to adjust color for gamelog crits and floating text from heal button
 * QoL - add foresight to roll buffs/debuffs
 * QoL - add find token button to player view players panel
