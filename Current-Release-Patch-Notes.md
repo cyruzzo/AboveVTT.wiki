@@ -1,5 +1,4 @@
 # Patch 1.44 - hotfix for player view error due to class change on character name field
-(awaiting store approval - download from [here](https://github.com/cyruzzo/AboveVTT/releases/tag/1.44) if you need it earlier)
 
 Bug Fixes 🛠
 
