@@ -1,3 +1,34 @@
+# Patch 1.44 - hotfix for player view error due to class change on character name field
+(awaiting store approval - download from [here](https://github.com/cyruzzo/AboveVTT/releases/tag/1.44) if you need it earlier)
+
+Bug Fixes 🛠
+
+* Fix - issue with token ghost when streaming having pointer events making things behind it unclickable
+* Fix - issue with mouse pointer getting stuck on crosshair/tokens not being selectable if while dragging a token someone else starts dragging it with streaming enabled and you deselect the token while they are still dragging.
+* Fix - image scale should not be reset on changing token size
+* Fix - issue where combat group header has conditions set if the copied token had conditions when added
+* Fix - issue where whole map is revealed to players if no player tokens or tokens with share vision are on the map
+* Fix - issue importing DDB compendium pages (feats, magic items, spells)
+* Fix - issue with outer light size if inner light is 0
+* Fix - error preventing players from loading due to DDB class change on player name
+* Fix - issue with popout gamelog styling
+* Fix - issue with some sidebar roll buttons not being added when inside the vtt
+* Fix - issue where player token name (pc data) on player join was set to blank
+* Fix - issue where combat carousel stayed on screen if opening character builder page from avtt
+* Fix - issue with player view light when toggling disabled vision for a scene
+* Fix - issue with roll buttons context menu if they have advantage applied from roll buffs
+
+Other Changes
+
+* QoL - remove the initial / when using / before <br/> (or other html tags) in player sheet action/item notes
+* QoL - add red/green colorblind text option to adjust color for gamelog crits and floating text from heal button
+* QoL - add foresight to roll buffs/debuffs
+* QoL - add find token button to player view players panel
+* QoL - explored vision trail color should better match light color when originally explored
+* QoL - add 'AVTT' to window title for players when connected
+* Performance - improve vision check for doors
+* Performance - better performance for many canvas operations
+
 # Patch 1.43 - hotfix for inventory management issue
 
 Bug Fixes 🛠
