@@ -1,5 +1,5 @@
-# Patch 1.44.1 (awaiting store approval can download it [here](https://github.com/cyruzzo/AboveVTT/releases/tag/1.44.1))
-* Fix - issue with error on first load if the scene darkness/line of sight opacity is 0 and has no walls 
+# Patch 1.44.1 
+* Fix - issue with error on first load if the scene has no walls and darkness/line of sight opacity is set to 0
 
 # Patch 1.44 - hotfix for player view error due to class change on character name field
 
