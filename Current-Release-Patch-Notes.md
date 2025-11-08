@@ -1,5 +1,5 @@
 # Patch 1.45
-(awaiting store approval - if you need it before then it can be downloaded at https://github.com/cyruzzo/AboveVTT/releases/tag/1.45)
+
 
 Bug Fixes 🛠
 
