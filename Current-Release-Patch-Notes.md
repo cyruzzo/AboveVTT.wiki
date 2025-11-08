@@ -77,7 +77,7 @@ Other Changes
 * QoL - add export csv button for audio library
 * QoL - allow reorder of audio tracks in playlist (not token audio)
 * QoL - have all selected token images change when using the change image sidebar from the token menu
-* QoL - add a spectate button to the campaign page for DMs
+* QoL - add a spectate button to the campaign page
 * QoL - add option to hide spectator UI by default to quick toggle options
 * QoL - allow more token appearance settings to be used by players if they have control of the token
 * QoL - when fade is enabled fade removed tracks (like switching playlists)
