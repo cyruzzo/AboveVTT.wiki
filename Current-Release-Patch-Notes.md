@@ -1,5 +1,6 @@
 # Patch 1.45
 
+Thanks to @andrewklingelhofer for their first contributions!
 
 Bug Fixes 🛠
 
