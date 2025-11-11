@@ -1,3 +1,21 @@
+# Patch 1.45.1 - Hotfix
+
+Bug Fixes 🛠
+
+* Fix - missing name in token settings
+* Fix - spectate combat tracker right margin
+* Fix - issue where sidebar modal would close if mouse down was inside but mouse up was outside it
+* Fix - issue where line of sight light wasn't getting the color selection
+* Fix - issue where players can see 'dm only' containers if popping out journal notes
+* Fix - issue where audio track could get stuck showing the loading spinner after starting to play
+* Fix - issue where playen token settings would reset when receiving an update message  (including position, resulting in rubber banding when updating hp) 
+* Fix - issue where player conditions aren't being removed from their token when removed from sheet
+* Fix - issue where player initiative could be incorrect if player was sending a move or other update token message at the same time
+
+Other Changes
+
+* Add option to blur regular and light drawings
+
 # Patch 1.45
 
 Thanks to @andrewklingelhofer for their first contributions!
