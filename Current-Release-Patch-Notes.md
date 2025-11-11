@@ -17,6 +17,10 @@ Other Changes
 
 * Add option to blur regular and light drawings
 
+<img src='https://github.com/user-attachments/assets/285a9ce7-fbd1-43fd-a0b3-da2fb1c82aef' width=45%>
+<img src='https://github.com/user-attachments/assets/bbfcdf1f-bcd4-410a-91d6-a051dd4c6282' width=45%>
+
+
 # Patch 1.45
 
 Thanks to @andrewklingelhofer for their first contributions!
