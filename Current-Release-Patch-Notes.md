@@ -1,4 +1,5 @@
 # Patch 1.45.1 - Hotfix
+(awaiting store approval, if you would like it before then you can find it [here](https://github.com/cyruzzo/AboveVTT/releases/tag/1.45.1))
 
 Bug Fixes 🛠
 
