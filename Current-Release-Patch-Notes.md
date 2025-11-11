@@ -12,6 +12,7 @@ Bug Fixes 🛠
 * Fix - issue where playen token settings would reset when receiving an update message  (including position, resulting in rubber banding when updating hp) 
 * Fix - issue where player conditions aren't being removed from their token when removed from sheet
 * Fix - issue where player initiative could be incorrect if player was sending a move or other update token message at the same time
+* Fix - issue where concentration check DCs would be incorrect for some tokens
 
 Other Changes
 
