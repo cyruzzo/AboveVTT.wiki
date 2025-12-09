@@ -10,7 +10,7 @@ Bug Fixes 🛠
 * Fix - issue where token row could fail to load
 * Fix - adjust snow weather overlay so its more visible on snow covered maps (white on white), tighten fall leaves random colors so they stay more in fall color range
 * Fix - one drive button should not appear in audio section
-* adjust stat grab so initiative and quick rolls also grab from the right stats
+* Fix - adjust stat grab so initiative and quick rolls also grab from the right stats
 * Fix - issue where player initiative would be changed/added to combat when rolling a creatures initiative from the extras pane
 * Fix - issue where a token had to be moved to update it's vision after manually entering elevation
 * Fix - issue with player token specific image customizations not being applied on drag out/placement
