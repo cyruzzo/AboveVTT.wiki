@@ -33,8 +33,8 @@ Other Changes
 * QoL - add highlight to selected image in change token modal to make it more clear the first image is set
 * QoL - add loot table template that adds buttons to add items to party inventory
 * Attempt at addressing dice occasionally not loading
-* Scene Data - tftyp Sunless Citadel 1.1 and 1.2 by Lauriel'
-* Scene Data - wel cloud fang keep by
+* Scene Data - tftyp Sunless Citadel 1.1 and 1.2 by Lauriel
+* Scene Data - wel cloud fang keep by Disil
 
 ## New Contributors
 * GaryTheBusDriver made their first contribution
