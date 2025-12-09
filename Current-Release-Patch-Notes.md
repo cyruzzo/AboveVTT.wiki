@@ -26,7 +26,7 @@ Bug Fixes 🛠
 
 Other Changes
 * Adds integration to Azmoria's file hosting service for AVTT
-* QoL - add button to note editor that opens avtt file picker or dropbox file picker to insert/embed files
+* QoL - add button to note editor that opens chosen file picker to insert/embed files
 * QoL - add a token option for blocking vision in a square/circle
 * QoL - Apply statblock stats to token when using a custom statblock with a PC sheet by @jeffsenn
 * QoL - allow players to move tokens if it's vision is shared with them and it is set to 'restrict player access'
