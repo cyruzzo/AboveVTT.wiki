@@ -1,5 +1,4 @@
 # Patch 1.46
-(awaiting store approval, can be downloaded [here](https://github.com/cyruzzo/AboveVTT/releases/tag/1.46))
 
 Bug Fixes 🛠
 * Fix - more issues with player token updates such as elevation and hidden
