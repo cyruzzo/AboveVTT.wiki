@@ -36,7 +36,7 @@
 
 ### Other Changes
 
-* Add Dm Screen Implementation (content displayed is basic rules + additional dmg rules if owned/shared with you) by @Drenam1
+* Add Dm Screen Implementation (content displayed is basic rules + additional DMG rules if owned/shared with you) by @Drenam1
 ![dmscreenexample](https://github.com/user-attachments/assets/aba51de4-bb83-455a-9d0e-b137efeb3a87)
 * Add polygon to token wall option shapes
 ![token wall polys](https://github.com/user-attachments/assets/ceebc981-d822-4257-b36d-c9c5a7a479a5)
