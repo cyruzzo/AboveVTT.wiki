@@ -32,15 +32,15 @@
 * QoL - allow custom items in loot table to be added to inventory
 * QoL - make quantities in loot table be input that set to 0 and sync to other players after being added to inventory. DM can reset the input
 * QoL - adds an "add all" button to treasure tables and a number to take input; 
-![shop](https://github.com/user-attachments/assets/51251525-f872-450a-b408-14287a03c6c6)
+> ![shop](https://github.com/user-attachments/assets/51251525-f872-450a-b408-14287a03c6c6)
 
 ### Other Changes
 
 * Add Dm Screen Implementation by @Drenam1
-Content displayed is basic rules + additional DMG rules if owned/shared with you, custom pages are planned for a future release
+> Content displayed is basic rules + additional DMG rules if owned/shared with you, custom pages are planned for a future release
 ![dmscreenexample](https://github.com/user-attachments/assets/aba51de4-bb83-455a-9d0e-b137efeb3a87)
 * Add polygon to token wall option shapes
-![token wall polys](https://github.com/user-attachments/assets/ceebc981-d822-4257-b36d-c9c5a7a479a5)
+> ![token wall polys](https://github.com/user-attachments/assets/ceebc981-d822-4257-b36d-c9c5a7a479a5)
 * Allow DDB Character Sheet Overhaul extension to load iframes with avtt on character sheet
 * Remove video selection from onedrive file picker due to changes on onedrives end preventing videos from working 
 * QoL - add token size and image scale to token folder override options
