@@ -9,9 +9,11 @@
 * Fix - issue with accented characters in item names preventing items from loading properly in the loot table; Beta Fix - issue with delete dm screen custom page button
 * Fix - attempt to prevent context menu from opening on some touch devices while dragging tokens
 * Fix - issue with flat damage rolls
-* Fix - issue with circle walls (token and darkness); Fix - issue with token walls not updating when someone else moves a token
+* Fix - issue with circle walls (token and darkness)
+* Fix - issue with token walls not updating when someone else moves a token
 * Fix - odd scroll behaviour of sidebar items
-* Fix - issue with custom statblock spells detection for `At will:` being case sensitive; Fix - issue with using links in spell lists in custom statblocks
+* Fix - issue with custom statblock spells detection for `At will:` being case sensitive
+* Fix - issue with using links in spell lists in custom statblocks
 * Fix - issue where point los fill tools wouldn't display correctly if loading from a different scene with smaller dimensions
 * Fix - issue with grid wizard aligners not being on map if offset or grid size is too large
 * Fix - issue with cached file picker urls
@@ -25,32 +27,41 @@
 * Fix - infinite loop if scene parentId = undefined
 * Fix - error on temp canvas not existing due to slow load
 * Fix - issue with some scene settings not displaying previews when expected
+* Fix - issue with notes titles that are too long pushing close button out of window
+
+
+
 
 ### Other Changes
 
+* Add Weather intensity by @Drenam1
+* QoL - add weather preview on dropdown/slider change
+* Add reroll damage 1's to roll buffs for feats like tavern brawler
+* Added multiple options for Hunters Mark, Spirit Shroud, and Conjure Minor Elementals to roll buffs by @lzenner
+* Add token random name generator button by @Drenam1
+* Add combat tracker option to add tokens not controlled by players to combat as hidden
+* Add option for custom aura/light animation RPM
+* Add ping scene/token to help->shortcuts list
+* Add importer buttons to journal page for quick handout importing; Add azmoria avtt file picker drag to journal panel; 
+* QoL - add multiselection for tokens and scenes. Support drag out tokens and limited right click menu options
+* QoL - add option to enable alphanumeric labels for grid
 * QoL - add custom pages to DM Screen
-* QoL - add hover text to icon ui main buttons
 * QoL - globally save some UI settings that are likely going to be the same preference across campaigns, instead of per campaign
 * QoL - Player combat tracker setting for next turn (on deck) indicator by @Drenam1
 * QoL - add roll with adv/dis option to buttons below gamelog
-* QoL - add multiselection for tokens and scenes. Support drag out tokens and limited right click menu options
 * QoL - Add UVTT drag in for azmoria's avtt file picker 
 * QoL - Self rolls/whispers shouldn't display a pending roll with ddb dice disabled for players (pending rolls will still display when on the same DDB account)
 * QoL - add a 1/4 damage button to gamelog buttons for save+resistance
 * QoL - in the editor 'enter' should always insert a paragraph element instead of copying the element the cursor is still inside (breaking out of containers should still be possible on 'enter' keypress on an empty line))
-* QoL - add option to enable alphanumeric labels for grid
-* QoL - add weather preview on dropdown/slider change
-* Add reroll damage 1's to roll buffs for feats like tavern brawler
-* Added multiple options for Hunters Mark, Spirit Shroud, and Conjure Minor Elementals to roll buffs by @lzenner
-* Add ping scene/token to help->shortcuts list
-* Add token random name generator button by @Drenam1
-* Add combat tracker option to add tokens not controlled by players to combat as hidden
-* Add option for custom aura/light animation RPM
-* Add importer buttons to journal page for quick handout importing; Add azmoria avtt file picker drag to journal panel; Fix - issue with notes titles that are too long pushing close button out of window
-* Add Weather intensity by @Drenam1
+* QoL - add hover text to icon ui main buttons
 * Scene Data - frtts tenebrous stone, quarry by Mordwraith
+
+### Performance 
 * Performance - improve performance of point line of sight light drawings
 * Performance - improve weather performance by @jeffsenn
+
+
+
 
 ## New Contributors
 * @lzenner made their first contribution
