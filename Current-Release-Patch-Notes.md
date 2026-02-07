@@ -1,5 +1,4 @@
 # Patch 1.48
-(awaiting store approval)
 
 ### Bug Fixes 🛠
 * Fix - issue with token wall scaling
@@ -30,28 +29,31 @@
 * Fix - issue with notes titles that are too long pushing close button out of window
 
 
-
-
 ### Other Changes
 
+* QoL - add multiselection for tokens and scenes. Support drag out tokens, drag and drop for encounters built in avtt and limited right click menu options. The controls are the same as when in rearrange mode `CTRL` to individually select, `SHIFT` to select all items between (in same folder).
+![multi select (1)](https://github.com/user-attachments/assets/baef6478-f613-4f4a-90be-5f9c6935e18a)
 * Add Weather intensity by @Drenam1
 * QoL - add weather preview on dropdown/slider change
+![weather intensity](https://github.com/user-attachments/assets/c75f600f-d6f5-45e7-afc6-1eef5d560229)
+* QoL - add roll with adv/dis option to buttons below gamelog
+![advdis](https://github.com/user-attachments/assets/a016e1a8-4a97-4ede-8fe8-12f8c6765758)
+* Add importer buttons to journal page for quick handout importing; Add azmoria avtt file picker drag to journal panel; 
+![import journal handouts](https://github.com/user-attachments/assets/51384ad0-b4c1-4b54-9582-98f5a8e25c08)
+* Add token random name generator button by @Drenam1
+![rename](https://github.com/user-attachments/assets/70ba527c-4c7e-4fc6-bce2-c8453acfcd06)
+* Add combat tracker option to add tokens not controlled by players to combat as hidden
+* QoL - Player combat tracker setting for next turn (on deck) indicator by @Drenam1
+* QoL - add a 1/4 damage button to gamelog buttons for save+resistance
 * Add reroll damage 1's to roll buffs for feats like tavern brawler
 * Added multiple options for Hunters Mark, Spirit Shroud, and Conjure Minor Elementals to roll buffs by @lzenner
-* Add token random name generator button by @Drenam1
-* Add combat tracker option to add tokens not controlled by players to combat as hidden
 * Add option for custom aura/light animation RPM
 * Add ping scene/token to help->shortcuts list
-* Add importer buttons to journal page for quick handout importing; Add azmoria avtt file picker drag to journal panel; 
-* QoL - add multiselection for tokens and scenes. Support drag out tokens and limited right click menu options
 * QoL - add option to enable alphanumeric labels for grid
 * QoL - add custom pages to DM Screen
 * QoL - globally save some UI settings that are likely going to be the same preference across campaigns, instead of per campaign
-* QoL - Player combat tracker setting for next turn (on deck) indicator by @Drenam1
-* QoL - add roll with adv/dis option to buttons below gamelog
 * QoL - Add UVTT drag in for azmoria's avtt file picker 
 * QoL - Self rolls/whispers shouldn't display a pending roll with ddb dice disabled for players (pending rolls will still display when on the same DDB account)
-* QoL - add a 1/4 damage button to gamelog buttons for save+resistance
 * QoL - in the editor 'enter' should always insert a paragraph element instead of copying the element the cursor is still inside (breaking out of containers should still be possible on 'enter' keypress on an empty line))
 * QoL - add hover text to icon ui main buttons
 * Scene Data - frtts tenebrous stone, quarry by Mordwraith
@@ -59,9 +61,6 @@
 ### Performance 
 * Performance - improve performance of point line of sight light drawings
 * Performance - improve weather performance by @jeffsenn
-
-
-
 
 ## New Contributors
 * @lzenner made their first contribution
