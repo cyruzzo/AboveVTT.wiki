@@ -35,7 +35,6 @@
 * QoL - add combat tracker turn timer option;
 * QoL - track tags should allow formatting inside them
 * QoL - allow tooltip links (as long as display text is used) in ability tracker container/tags; 
-* Performance - clamp auto scaling to a smaller value to help some gpusafter recent updates;
 * QoL - adjust wall width more with zoom in to allow more precise placement; 
 * QoL - Custom statblocks will detect and use static number initative if no modifier is detected. Auto detected after intiative mod: `+3 (13)`/`+3`  Static: `13`/`(13)`
 * QoL - scale token rotation grabbers with zoom level
