@@ -5,7 +5,7 @@
 * Fix - issue with add tokens not controlled by players being default on if undefined (combat settings data exists but setting not changed before)
 * Fix - issue where notes/statblocks with images attached may not display rollable/other buttons we add
 * Fix - issue with item links going to an error 500 page when using loot/shop tables
-* Fix - several cases where journal should be duplicating the element and styles; QoL - add statblock header option to journal
+* Fix - several cases where journal should be duplicating the element and styles
 * Fix - error on scene load when a negative radius was applied to point los
 * Fix - issue with double scene load due to rounding error
 * Fix - fallback code error on joining as player when fetching color from DDB fails
@@ -35,23 +35,30 @@
 * Fix - issue with quantity of dice still displaying after clicking a roll on our dice below chat
 * Fix - context menu roll to DM for players and self for DM user
 
-### Other Changes
-* Add support for DDB's new 3d dice toggle
+### Journal/Custom Statblocks
+* QoL - add statblock header option to journal
+* QoL - track tags should allow formatting inside them
+* QoL - allow tooltip links (as long as display text is used) in ability tracker container/tags =
+* QoL - Custom statblocks will detect and use static number initative if no modifier is detected. Auto detected after intiative mod: `+3 (13)`/`+3`  Static: `13`/`(13)`
+
+### New token adjustment hotkeys/options
+* QoL - Add Flip Option for Token Images hotkey `|` by @jeffsenn
+* QoL - Implement key handler, `[` and `]`, for incrementally rotating selected token group  by @jeffsenn
+* QoL - add hotkeys for move to top/bottom for tokens `/` for bottom and `'` for top
+* Add missing hotkeys to keyboard shortcuts listing for arrow key movement/rotation
+
+### Timers
 * QoL - add `/timer Timer Title 5:00` and `/timer 5:00` to chat commands. Adds a timer to the top of gamelog for all players with title and mm:ss time
 * QoL - add combat tracker turn timer option
-* QoL - track tags should allow formatting inside them
-* QoL - allow tooltip links (as long as display text is used) in ability tracker container/tags 
-* QoL - adjust wall width more with zoom in to allow more precise placement
-* QoL - Custom statblocks will detect and use static number initative if no modifier is detected. Auto detected after intiative mod: `+3 (13)`/`+3`  Static: `13`/`(13)`
-* QoL - scale token rotation grabbers with zoom level
+
+### Other Changes
+* Add support for DDB's new 3d dice toggle
 * QoL - add button to toggle disabling player's scene view, DM's will still be able to preview the scenes by joining as player/spectator
-* Add Flip Option for Token Images hotkey `|` by @jeffsenn
-* Implement key handler, `[` and `]`, for incrementally rotating selected token group  by @jeffsenn
-* QoL - add hotkeys for move to top/bottom for tokens `/` for bottom and `'` for top
 * QoL - checking token vision for DM should show fog as opaque to better match player view
-* Add missing hotkeys to keyboard shortcuts listing for arrow key movement/rotation
-* Add Scene Data contributors to contributor list (ones I could find/remember)
+* QoL - adjust wall width more with zoom in to allow more precise placement
+* QoL - scale token rotation grabbers with zoom level
 * Performance - more vision adjustments for fewer draws and remove unnecessary canvas
 * Performance - apply auto scaling to non-youtube video maps
 * Performance - adjust truevision check for fewer image data lookups
 * Performance - reduce memory usage by reusing the same offscreen canvas where possible
+* Add Scene Data contributors to contributor list (ones I could find/remember)
