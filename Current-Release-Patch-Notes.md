@@ -11,31 +11,37 @@
 * Fix - fallback code error on joining as player when fetching color from DDB fails
 * Fix - token alignment on scale change of scenes autoscaled after already having tokens on them
 * Fix - only draw to canvas when displaying wall
-* Fix - double call to scenes on load;
-* Fix - issue with death saves right click menu; Fix - tab title having AVTT when just viewing player sheet
+* Fix - double call to scenes on load
+* Fix - issue with death saves right click menu
+* Fix - tab title having AVTT when just viewing player sheet
 * Fix - issue in firefox with tools menu length
 * Fix - issue with flat value rolls not being sent to gamelog when using ddb dice
 * Fix - Don't move or rotate restricted/locked tokens as part of a selection rotation (unless grouped) by @jeffsenn
-* Fix - issue with dragging tokens that are grouped, and selection box for dm when grouped tokens are decluttered;
+* Fix - issue with dragging tokens that are grouped, and selection box for dm when grouped tokens are decluttered
 * Fix - issue where scene will reload for hex maps when not needed (adjusting scene settings like grid, weather, light etc)
-* Fix - issue where rotating a token and scrolling the screen would cause the 'look here' icon to be out of place and cause the  rotation to not working as expected with mouse position by @jeffsenn
+* Fix - issue where rotating a token and scrolling the screen would cause the 'look here' icon to be out of place and cause the rotation to not working as expected with mouse position by @jeffsenn
 * Fix - issue with moving tokens between scenes with portals not having the correct settings
 * Fix - issue of open5e monsters erroring on viewing statblock in side panel
 * Fix - issue where fog wasn't hiding tokens for the DM when checking token vision=
-* Fix - DM button not updating to current scene when leaving grid wizard; Fix - issue where closing the scene settings while loading grid wizard causes scene to get stuck loading;
-* Fix - issue with gamelog not appearing for players; Fix - issue with dice not being visible; Fix - dice messaging;
-* Fix - our dice buttons below gamelog; Fix - dice button position
-* Fix - icon rolls and crit range;
-* Fix - issue with rolls if 3d dice is disabled by DDB, we may be able to support this in the future but for 3d dice for now when using ddb dice; Fix - issue with quantity of dice still displaying after clicking a roll on our dice below chat;
+* Fix - DM button not updating to current scene when leaving grid wizard 
+* Fix - issue where closing the scene settings while loading grid wizard causes scene to get stuck loading
+* Fix - issue with gamelog not appearing for players
+* Fix - issue with dice not being visible
+* Fix - dice messaging
+* Fix - our dice buttons below gamelog
+* Fix - dice button position
+* Fix - icon rolls and crit range
+* Fix - issue with rolls if 3d dice is disabled by DDB, we may be able to support this in the future but for 3d dice for now when using ddb dice 
+* Fix - issue with quantity of dice still displaying after clicking a roll on our dice below chat
 * Fix - context menu roll to DM for players and self for DM user
 
 ### Other Changes
 * Add support for DDB's new 3d dice toggle
 * QoL - add `/timer Timer Title 5:00` and `/timer 5:00` to chat commands. Adds a timer to the top of gamelog for all players with title and mm:ss time
-* QoL - add combat tracker turn timer option;
+* QoL - add combat tracker turn timer option
 * QoL - track tags should allow formatting inside them
-* QoL - allow tooltip links (as long as display text is used) in ability tracker container/tags; 
-* QoL - adjust wall width more with zoom in to allow more precise placement; 
+* QoL - allow tooltip links (as long as display text is used) in ability tracker container/tags 
+* QoL - adjust wall width more with zoom in to allow more precise placement
 * QoL - Custom statblocks will detect and use static number initative if no modifier is detected. Auto detected after intiative mod: `+3 (13)`/`+3`  Static: `13`/`(13)`
 * QoL - scale token rotation grabbers with zoom level
 * QoL - add button to toggle disabling player's scene view, DM's will still be able to preview the scenes by joining as player/spectator
