@@ -2,7 +2,7 @@
 
 * Fix - dice panel flashing when viewing the sheet outside avtt and rolling
 * Fix - issue with dice rolling on characters not part of a campaign
-* Fix the mouse drop point for token placement by @jeffsenn in https://github.com/cyruzzo/AboveVTT/pull/3995
+* Fix - the mouse drop point for token placement by @jeffsenn in https://github.com/cyruzzo/AboveVTT/pull/3995
 * Fix - issue where player view would display the DM map
 * Fix - issue with aura/light sizes if 'units per square' in manual grid options is unset
 * Fix - issue with wall drawing preview not matching size of walls based on zoom
