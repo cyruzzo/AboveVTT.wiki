@@ -1,5 +1,18 @@
+# Hotfix Patch 1.49.1
+
+* Fix - dice panel flashing when viewing the sheet outside avtt and rolling
+* Fix - issue with dice rolling on characters not part of a campaign
+* Fix the mouse drop point for token placement by @jeffsenn in https://github.com/cyruzzo/AboveVTT/pull/3995
+* Fix - issue where player view would display the DM map
+* Fix - issue with aura/light sizes if 'units per square' in manual grid options is unset
+* Fix - issue with wall drawing preview not matching size of walls based on zoom
+* Fix - issue where streamed dice rolls are sending fulfilled messages, causing the math/other information to disappear in the log 
+* Fix - roll default menu checkboxes for players 
+* Fix - issue with manual dice rolls
+* QoL - add roll to self back for player users after DDB removed it
+
 # Patch 1.49
-(awaiting store approval)
+
 
 ### Bug Fixes 🛠
 * Fix - issue with add tokens not controlled by players being default on if undefined (combat settings data exists but setting not changed before)
