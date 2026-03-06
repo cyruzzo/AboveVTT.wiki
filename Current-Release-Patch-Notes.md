@@ -1,3 +1,37 @@
+# Patch 1.50 (awaiting store approval)
+
+### Bug Fixes 🛠
+* Fix - issue with dice results wait timer, causes issues with icon chain rolls and quick rolls in succession
+* Fix - initialize dice faster for player view so they are less likely to get stuck not rolling if clicked too quickly
+* Fix - gamelog mouse wheel scroll issue
+* Fix - issue with single scene exports on importing rebuilding old folder structure if a scene was moved (only fixes new exports)
+* Fix - error on multi-selected scene export
+* Fix - reprocess log history outside avtt when gamelog openned
+* Fix occasional rotation visual jump in single token rotate by @jeffsenn
+* Fix - issue with DM still loading dm map when disabled
+* Fix - enable 'd' hotkey for players drawing
+* Fix - flat value rolls that have added constants (eg rage roll buff)
+* Fix - issue with rolling dice on the builder page
+* Fix - error due to script load order
+* Fix - issue with extra player data being sent causing messages to be too large
+* Fix - issue with DM sending messages to chat
+* Fix - issue with reading DM avatar with new page header
+* Fix - apply 'send to (default)' menu fix for DMs viewing player sheets (ddb bug)
+* Fix - note hover preview should always be fully on screen
+* Fix - error on character sheet due when receiving messages
+* Fix - scene note icon background color
+* Fix - scene note height pushing send to gamelog button off screen
+
+
+### Other Changes
+* QoL - allow faster rolls for players since new system allows additional dice rolls while waiting for results
+* QoL - allow dice rolls to be queued if sent/clicked during another roll
+* QoL - add backup timer for new dice (players) to send results we already have if dice don't complete rolling in a short time
+* QoL - add healer (2024) reroll 1's for healing to roll buffs/debuffs
+* Remove dice stream option, will be revisited in the future after we decide what to do with DM view if we can't load new dice
+
+---
+
 # Hotfix Patch 1.49.1
 
 * Fix - dice panel flashing when viewing the sheet outside avtt and rolling
