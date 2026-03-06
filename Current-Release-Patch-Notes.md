@@ -7,7 +7,7 @@
 * Fix - issue with single scene exports on importing rebuilding old folder structure if a scene was moved (only fixes new exports)
 * Fix - error on multi-selected scene export
 * Fix - reprocess log history outside avtt when gamelog openned
-* Fix occasional rotation visual jump in single token rotate by @jeffsenn
+* Fix - occasional rotation visual jump in single token rotate by @jeffsenn
 * Fix - issue with DM still loading dm map when disabled
 * Fix - enable 'd' hotkey for players drawing
 * Fix - flat value rolls that have added constants (eg rage roll buff)
