@@ -1,4 +1,4 @@
-# Patch 1.51 (awaiting store approval)
+# Patch 1.51
 
 ### Dice Bug Fixes 🛠
 * Fix - issue where using DDB dice buttons is rolling two sets of dice due to DDB changes to their click events on buttons
