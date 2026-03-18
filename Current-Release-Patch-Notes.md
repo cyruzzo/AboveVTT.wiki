@@ -1,3 +1,14 @@
+# Hotfix 1.51.1 (awaiting store approval)
+### Bug Fixes 🛠
+* Fix - issue with text placement due to double scaling, and shown token names always displaying
+* Fix - issue with z-index for moveable windows
+* Fix - hp visuals not being hidden when token isn't visible
+* Fix - token settings order so disable border is beside border color and flip is beside heading 
+### Other Changes
+* Adjust selected token border size/position
+* Don't pop moveable frames ahead of things that should be in front of them by @jeffsenn
+
+
 # Patch 1.51
 
 ### Dice Bug Fixes 🛠
