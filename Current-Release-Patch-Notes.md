@@ -1,4 +1,4 @@
-# Hotfix 1.51.1 (awaiting store approval)
+# Hotfix 1.51.1 
 ### Bug Fixes 🛠
 * Fix - issue with text placement due to double scaling, and shown token names always displaying
 * Fix - issue with z-index for moveable windows
