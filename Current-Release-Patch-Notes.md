@@ -1,5 +1,4 @@
 # Hotfix 1.52
-(awaiting store approval)
 
 ### Bug Fixes 🛠
 * Fix - context menu z-index
