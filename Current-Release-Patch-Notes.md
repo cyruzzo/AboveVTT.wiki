@@ -72,7 +72,7 @@
 * Adjust token sync to reduce duplicate code
 * Add new dice event listener earlier in load
 
-## New Contributors
+### New Contributors
 * @Jumbalicious79 made their first contribution
 
 
