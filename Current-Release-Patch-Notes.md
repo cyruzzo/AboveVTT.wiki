@@ -70,6 +70,7 @@
 * Fix - remove unused dragbox that appears in top left (very small) when using 'select only fully inside' drag (drag up vs down)
 * Fix - issue of players moving off map
 * Fix - door conversion converting object walls
+* Fix - death saves rolls and hit dice not rolling or not applying healing 
 
 ### Other Changes
 
