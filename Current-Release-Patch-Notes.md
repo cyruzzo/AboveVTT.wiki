@@ -1,5 +1,5 @@
 # Patch 1.53 
-(awaiting store approval)
+
 
 ### Bug Fixes 🛠
 * Fix - grid brush position being incorrect
