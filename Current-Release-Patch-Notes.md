@@ -3,7 +3,7 @@
 ### Bug Fixes 🛠
 * Fix - issue with right click place token for specific token images when using azmoria avtt file picker, causing the limited time link to be applied to the token
 * Fix - issue where popping out a note prevents it from being reopenned in the abovevtt window
-* issue on reopenning a minimized note from the sidebar not displaying correctly
+* Fix - issue where reopenning a minimized note from the sidebar causes it to display incorrectly
 * Fix - issue with arrow key movement on under darkness tokens breaking further arrow key movement attempts
 * Fix - slight alignment issue for underdarkness images
 * Fix - issue where an error would occur for players if their pc name was only 1 character
