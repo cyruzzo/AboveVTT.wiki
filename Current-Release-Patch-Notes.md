@@ -17,7 +17,7 @@
 ### Other Changes
 * Campaign Export Reminder setting and previous link Scene Recovery by @jeffsenn
 * QoL - Allow users to adjust sidebar width by @Valamorde
-* QoL - add custom statblock CR to listing
+* QoL - add custom statblock CR to token listing
 * QoL - Add stop and  pause / play buttons to gamelog timers
 * Add warning and download export button to reset link confirmation box
 * Add devilsight and truesight as seperate options so you no longer need 2 tokens if a pc has 2 types of vision
