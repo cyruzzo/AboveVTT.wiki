@@ -1,3 +1,10 @@
+# Hotfix 1.54.1 (awaiting store approval)  
+### Bug Fixes 🛠
+* Fix - issue with tremorsense monsters being unplaceable by @Azmoria in https://github.com/cyruzzo/AboveVTT/pull/4358
+* Fix - issue with light presets if not including new devilsight/truesight by @Azmoria in https://github.com/cyruzzo/AboveVTT/pull/4360
+* Fix - issue with door name 'always display name' not being togglable on the first time the menu is opened if default is off by @Azmoria in https://github.com/cyruzzo/AboveVTT/pull/4361
+* Fix - issue with export reminder not being togglable off by @Azmoria in https://github.com/cyruzzo/AboveVTT/pull/4362
+
 # Patch 1.54
 
 ### Bug Fixes 🛠
