@@ -1,4 +1,5 @@
 # Hotfix 1.54.1 (awaiting store approval)  
+
 ### Bug Fixes 🛠
 * Fix - issue with tremorsense monsters being unplaceable by @Azmoria in https://github.com/cyruzzo/AboveVTT/pull/4358
 * Fix - issue with light presets if not including new devilsight/truesight by @Azmoria in https://github.com/cyruzzo/AboveVTT/pull/4360
