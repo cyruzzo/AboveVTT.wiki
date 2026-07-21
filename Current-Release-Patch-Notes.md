@@ -1,4 +1,4 @@
-# Patch 1.56 (awaiting store approval)
+# Patch 1.56 
 
 ### Bug Fixes 🛠
 * Fix - issue with line aoe being on the scene preventing token selection
