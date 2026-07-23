@@ -60,9 +60,8 @@
 * QoL - add roll buttons to imported DDB sources
 * QoL - swap imported source tooltips to avtt tooltips with send to gamelog/other buttons and allow it to leave source container
 * QoL - add tooltips within tooltips where possible
-* QoL - add dropdown to monsters and monster folder to include avatar and/or full size images if available for DDB monsters
+* QoL - add options to monsters and monster folder to include avatar and/or full size images if available for DDB monsters
 * QoL - apply roll buttons to more spaces in the sidebar
-* QoL - More roll buttons should appear in the pc sidebar
 * Add random number affix option for tokens
 * Update tooltip coloring to match tooltip colors since 2024 release
 * Refactor hover tooltips/note previews to reduce code duplication
