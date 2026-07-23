@@ -70,6 +70,7 @@
 * Performance - improve token vision while dragging, especially when holding a key such as ctrl to toggle snap to grid
 * Performance - adjust token reveal/hide from line of sight to run when an animation frame is available rather then just throttled
 * Performance - improve selected token vision performance for DM
+* Performance - some images link the tokens panel should have better priority loading - only loading in images in view
 
 
 # Patch 1.56 
