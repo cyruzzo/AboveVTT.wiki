@@ -1,7 +1,7 @@
 # Hotfix 1.57.1 (awaiting store approval)
 
 ### Bug Fixes 🛠
-* Fix - issue with notes/name fields not being settable for items on character sheet, or unable to remove customizations if already set only edit them 
+* Fix - player sheet/view crashing when creating/removing a custom note/name to an item/ability
 
 ### Other Changes
 * QoL - add warning and suggested fix options for player/dm maps being out of alignment
