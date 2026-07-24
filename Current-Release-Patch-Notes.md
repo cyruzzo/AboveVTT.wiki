@@ -1,9 +1,9 @@
 # Hotfix 1.57.1 (awaiting store approval)
 
-###Bug Fixes 🛠
+### Bug Fixes 🛠
 * Fix - issue with notes/name fields not being settable for items on character sheet, or unable to remove customizations if already set only edit them 
 
-###Other Changes
+### Other Changes
 * QoL - add warning and suggested fix options for player/dm maps being out of alignment
 * QoL - add roll buttons to custom items sidebar
 
