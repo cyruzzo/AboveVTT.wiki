@@ -1,7 +1,7 @@
 # Hotfix 1.57.1 (awaiting store approval)
 
 ### Bug Fixes 🛠
-* Fix - player sheet/view crashing when creating/removing a custom note/name to an item/ability
+* Fix - player sheet/view crashing when creating a custom note/name for an item
 
 ### Other Changes
 * QoL - add warning and suggested fix options for player/dm maps being out of alignment
