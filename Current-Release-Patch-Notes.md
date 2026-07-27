@@ -1,4 +1,4 @@
-# Patch 1.58 (awaiting store approval)
+# Patch 1.58
 ### Bug Fixes 🛠
 
 * Fix - issue with changing max hp in right click menu
