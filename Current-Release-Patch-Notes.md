@@ -9,6 +9,9 @@
 * Fix - issue with undefined context causing error on scene load if message received during scene change
 * Fix - issue with token aura flashing visible for a moment when a token is moved out of los
 * Fix - issue with some damage roll buffs
+* Fix - scroll being prevent when hovering some items in sidebar
+* Fix - legacy badge for player sided tooltips; Beta Fix - overflowing gamelog
+* Fix - issue with player side tooltips that were sent to gamelog missing sidebar, and table/roll button colors in underdark mode sheets
 
 
 ### Other Changes
