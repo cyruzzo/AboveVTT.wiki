@@ -90,7 +90,7 @@
 - Add insert checkbox to text editor (`[checkbox]` as a quick tag)
 - Add proficiency checkbox option to note/journal editor ( `[prof]` empty,`[prof 1]` profcient,`[prof 2]` expertise,`[prof 3] half profcient`)
 - Add ability to add a saving throws to roll commands eg `/dmg 8d6 Fireball:Fire:Dex 14` or `/r  8d6 Fireball:Fire Damage:Dex 14`
-- Add boss hp bar
+- Add boss hp bar as a health display option
 - Add option to embed DDB source sections directly into notes via link (instead of tooltip only)
 - Remove duplicate DDB websocket connection
 
