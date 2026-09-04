@@ -67,7 +67,6 @@
 - Fix - prevent flashing cursor on tooltip hover in gamelog
 - Fix - remove join avtt button from deactived characters since they have no associated campaign data
 - Fix - removed change image from AoE (was available in menu but not functional)
-- Fix - rendering issue causing some parts of large maps to be cut off
 - Fix - ruler text shouldn't move so far from end of ruler on zoom in
 - Fix - scroll being prevent when hovering some items in sidebar
 - Fix - selecting weather should preview it even if going from none to enabled weather
@@ -125,6 +124,7 @@
 - Performance - minor memory improvement for some weather effects/disabled weather
 - Performance - reduce performance impact of cursor/ruler stream
 - Performance Fix - infinite gpu rendering loop in DDBs worker triggered by any window resize event (which we trigger)
+- Performance Fix - rendering issue causing some parts of large maps to be cut off
 
 ### Scene Data
 - Scene Data - Emerald Grove in cotn by Blue Kraken Gaming
