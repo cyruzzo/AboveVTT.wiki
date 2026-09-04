@@ -10,12 +10,12 @@
 - Fix - DM gamelog send to checkmark  not displaying
 - Fix - edit note dialog position
 - Fix - error loop due to logging errors
-- Fix - error when a token somehow ends up to far off map no ray touches the scene
+- Fix - error when a token somehow ends up so far off map no ray touches the scene
 - Fix - gamelog dice buttons slow to respond
 - Fix - homebrew tooltip loading times
 - Fix - hover description of number inputs for token settings
 - Fix - initiative rolls should always have the 'ability check' roll type
-- Fix - issue  where hidden would be removed when 'remove all' is selected in conditions
+- Fix - issue where hidden would be removed when 'remove all' is selected in conditions
 - Fix - issue marking death saves manually, and death markers duplicating when rolling from the sidebar
 - Fix - issue where '/day each' was being detected as '/day' for  trackers on some legacy statblocks
 - Fix - issue where a scroll bar would appear when rolling with the sidebar closed outside avtt
