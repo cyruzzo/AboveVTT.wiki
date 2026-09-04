@@ -14,7 +14,6 @@
 - Fix - gamelog dice buttons slow to respond
 - Fix - homebrew tooltip loading times
 - Fix - hover description of number inputs for token settings
-- Fix - infinite loop in DDBs worker due to window resizing (we force window resize events)
 - Fix - initiative rolls should always have the 'ability check' roll type
 - Fix - issue  where hidden would be removed when 'remove all' is selected in conditions
 - Fix - issue marking death saves manually, and death markers duplicating when rolling from the sidebar
@@ -39,7 +38,7 @@
 - Fix - issue with missing thumbnails
 - Fix - issue with monster statblocks not fitting  window when resized
 - Fix - issue with move to top/bottom not working on some scenes
-- Fix - issue with official statblock spell trackers reading from above lines for title if <br> is used instead of <p>
+- Fix - issue with official statblock spell trackers reading from above lines for title if `<br>` is used instead of `<p>`
 - Fix - issue with open5e reading charisma stat wrong
 - Fix - issue with page up/down in note editor scrolling main window
 - Fix - issue with peer connection looping connection states
@@ -121,11 +120,11 @@
 - QoL - update ruler to not scale with scene scale so it doesn't get so large
 
 ###  Performance
-- Performance -  minor memory improvement for some weather effects
 - Performance - add a suggestion for browser to use dedicated (high performance) gpu
 - Performance - fix issue with conflicting script
 - Performance - minor memory improvement for some weather effects/disabled weather
 - Performance - reduce performance impact of cursor/ruler stream
+- Performance Fix - infinite gpu rendering loop in DDBs worker triggered by any window resize event (which we trigger)
 
 ### Scene Data
 - Scene Data - Emerald Grove in cotn by Blue Kraken Gaming
