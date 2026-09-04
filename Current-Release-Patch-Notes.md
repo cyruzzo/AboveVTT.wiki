@@ -80,7 +80,7 @@
 - Fix - weapon and some weapon property tooltip issues
 
 ### Other Changes
-- Add setting to force spell tooltips to be 2024 versions
+- Add setting to force spell/item tooltips to be 2024 versions (this does not apply to rules/monsters or other tooltip types)
 - Add temp hp to monster tokens
 - Add option to adjust/add aoe images
 - Add new DDB dice and dice stream to DM view, remove old dice stream
