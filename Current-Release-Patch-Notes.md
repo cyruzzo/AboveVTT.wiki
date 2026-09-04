@@ -8,7 +8,7 @@
 - Fix - combat carousel position when sidebar closed
 - Fix - display name for Spectator in gamelog
 - Fix - DM gamelog send to checkmark  not displaying
-- Fix - edit not dialog position
+- Fix - edit note dialog position
 - Fix - error loop due to logging errors
 - Fix - error when a token somehow ends up to far off map no ray touches the scene
 - Fix - gamelog dice buttons slow to respond
