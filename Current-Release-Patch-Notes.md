@@ -124,7 +124,7 @@
 - Performance - minor memory improvement for some weather effects/disabled weather
 - Performance - reduce performance impact of cursor/ruler stream
 - Performance Fix - infinite gpu rendering loop in DDBs worker triggered by any window resize event (which we trigger)
-- Performance Fix - rendering issue causing some parts of large maps to be cut off
+- Performance Fix - rendering issue causing some parts of large maps to be cut off or fragmented when zoomed out
 
 ### Scene Data
 - Scene Data - Emerald Grove in cotn by Blue Kraken Gaming
