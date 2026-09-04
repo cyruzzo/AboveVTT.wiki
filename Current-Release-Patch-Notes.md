@@ -107,7 +107,7 @@
 - QoL - add ritual icon to spell tooltips and links
 - QoL - add token right click menu to combat tracker rows
 - QoL - add Triage Expert feat to roll buff/debuff to roll 1 extra die for healing
-- QoL - adjust join avtt buttons on campaign page to differentiate from 'launch vtt' more, add text above 'lauch vtt' to indicate it is MAPS
+- QoL - adjust join avtt buttons on campaign page to differentiate from 'launch vtt' more, add text above 'launch vtt' to indicate it is MAPS
 - QoL - allow custom aoe styles to be detected for custom aoe buttons
 - QoL - allow dice bar in the gamelog to have negative dice
 - QoL - display overflow temp hp for hp meter where possible
