@@ -82,16 +82,27 @@
 - Add setting to force spell/item tooltips to be 2024 versions (this does not apply to rules/monsters or other tooltip types)
 - Add temp hp to monster tokens
 - Add option to adjust/add aoe images
+<img width="800px" alt="customaoe" src="https://github.com/user-attachments/assets/70b7b066-ab14-4878-b5cf-5b3e64e8ce5f" />
+
 - Add new DDB dice and dice stream to DM view, remove old dice stream
 - Add DM suggested settings per campaign
-- Add character sheet template to notes tab, has limited player edit capability
+<img width="400px" alt="image" src="https://github.com/user-attachments/assets/4faf0902-a800-4be2-b001-6f2f39c399d9" />
+
+- Add character sheet template to note/statblock editor, has limited player edit capability. Note 2 people updating the sheet at once may currently cause syncing issues
+<img width="800px" alt="pc template" src="https://github.com/user-attachments/assets/0a7941d1-8033-4e2c-bac8-895d937fe2ca" />
+
 - Add [item][/item] tags for equipment/adventuring gear can now be used with just a name (like spells/magic items)
 - Add option to add a tracker with a hidden id via `[track id=Arrows]20[/track]`
 - Add insert checkbox to text editor (`[checkbox]` as a quick tag)
 - Add proficiency checkbox option to note/journal editor ( `[prof]` empty,`[prof 1]` profcient,`[prof 2]` expertise,`[prof 3] half profcient`)
 - Add ability to add a saving throws to roll commands eg `/dmg 8d6 Fireball:Fire:Dex 14` or `/r  8d6 Fireball:Fire Damage:Dex 14`
 - Add boss hp bar as a health display option
+<img width="800px" alt="boss hp bar" src="https://github.com/user-attachments/assets/fcc75f36-a2aa-44d7-8704-a735f1075fae" />
+
 - Add option to embed DDB source sections directly into notes via link (instead of tooltip only)
+<img width="800px" alt="ddb section embed" src="https://github.com/user-attachments/assets/5b5b269a-b5a5-44c2-a24a-5e82121c9320" />
+
+
 - Remove duplicate DDB websocket connection
 
 ### QoL
