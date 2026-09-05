@@ -1,4 +1,4 @@
-# Patch 1.59 (awaiting store approval)
+# Patch 1.59
 
 ### Bug Fixes 🛠
 - Fix - adjust damage buttons so two sets shouldn't show up on the same entry
