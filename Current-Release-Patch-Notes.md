@@ -1,3 +1,29 @@
+# Hotfix 1.59.1 (awaiting store approval)
+
+### Bug Fixes 🛠
+* Fix - issue with vision failing to reveal tokens on linux machines running chromium browsers by @firelightrpg
+* Fix - UVTT map fallback to regular image loading failing
+* Fix - issue with journal sorting error causing folders to seeming vanish until next journal tab redraw (like dragging a folder or creating a new one)
+* Fix - token note trackers not matching in note tooltip
+* Fix - issue with renaming notes/folders in the journal if they have `'` in their name
+* Fix - disabled ddb dice rolls display an extra +0 modifier on some rolls
+* Fix - initiative roll button roll type detection for some statblocks
+* Fix - issue with icon roll and note buttons openning the sidebar
+* Fix - set messages for dice streams to not persist
+* Fix - adjust ddb message broker exponential back off reconnect to match avtt reconnect
+* Fix - issue with group data staying on tokens making them not appear in the combat tracker
+* Fix - race condition where player user isn't detected causing issue like dice not being visible to others
+* Fix - token being inside truesight would be off in some locations causing the token to be revealed late
+* Fix - remove extra 'to' in hotkey description
+* Fix - display/hover note checkbox syncing
+
+### Other Changes
+* QoL - add '+' button to PC folders that like encounters add all pc tokens in a folder to the scene
+* QoL - diagonal arrow key movement on hex grids should be more consistent about not skipping hexes
+* Add sneak attack to roll buffs
+* Peformance - delay reloading map at larger scale when zooming in to make zoom performance better on large maps
+
+
 # Patch 1.59
 
 ### Bug Fixes 🛠
