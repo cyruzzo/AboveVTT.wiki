@@ -1,7 +1,8 @@
-# Hotfix 1.59.1 (awaiting store approval)
+# Hotfix 1.59.1
 
 ### Bug Fixes 🛠
 * Fix - issue with vision failing to reveal tokens on linux machines running chromium browsers by @firelightrpg
+* Fix - race condition where player user isn't detected causing issue like dice not being visible to others
 * Fix - UVTT map fallback to regular image loading failing
 * Fix - issue with journal sorting error causing folders to seeming vanish until next journal tab redraw (like dragging a folder or creating a new one)
 * Fix - token note trackers not matching in note tooltip
@@ -12,7 +13,6 @@
 * Fix - set messages for dice streams to not persist
 * Fix - adjust ddb message broker exponential back off reconnect to match avtt reconnect
 * Fix - issue with group data staying on tokens making them not appear in the combat tracker
-* Fix - race condition where player user isn't detected causing issue like dice not being visible to others
 * Fix - token being inside truesight would be off in some locations causing the token to be revealed late
 * Fix - remove extra 'to' in hotkey description
 * Fix - display/hover note checkbox syncing
