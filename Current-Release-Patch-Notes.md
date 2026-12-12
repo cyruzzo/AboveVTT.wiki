@@ -44,7 +44,7 @@
 * Scene Data - add and update scene data for several pbtso scenes by jrglasgow
 * Scene Data - add wel scene data by Disil
 * Scene Data - crooked moon p2 scene data by WhoctorDo
-* Scene Data - aud scene data by WhoctorDo
+* Scene Data - add aud scene data by WhoctorDo
 * Github action update to read pull request title from environment by @Shengcun-Scanner
 * Performance - remove redundant vision check on scene load that was slightly slowing load
 * Performance - improve scene load time for scenes with many tokens (mostly for DM), reduce memory spike during initial scene load
