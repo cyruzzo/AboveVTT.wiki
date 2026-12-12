@@ -41,7 +41,7 @@
 * Add W RPG Maps uvtt creator/avtt scene image hosting to compatible tools
 * To prevent issues add a message/auto disconnect with optional reconnect when two DM instances are detected as connected
 * Scene Data - Add support for scene notes to DDB importable scenes
-* Scene Data - and and update scene data for several pbtso scenes by jrglasgow
+* Scene Data - add and update scene data for several pbtso scenes by jrglasgow
 * Scene Data - add wel scene data by Disil
 * Scene Data - crooked moon p2 scene data by WhoctorDo
 * Scene Data - aud scene data by WhoctorDo
