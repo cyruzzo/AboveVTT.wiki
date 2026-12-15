@@ -2,10 +2,10 @@
 
 ### Bug Fixes 🛠
 
-Fix - issue where some roll buttons are still triggering double rolls for touch devices
-Fix - issue with both roll context menus appearing when using touch devices and other context menu issues for touch 
-Fix - issue with browser context menu appearing on icon roll buttons
-Fix - issue with DDB scene import due to erroring on function import
+* Fix - issue where some roll buttons are still triggering double rolls for touch devices
+* Fix - issue with both roll context menus appearing when using touch devices and other context menu issues for touch 
+* Fix - issue with browser context menu appearing on icon roll buttons
+* Fix - issue with DDB scene import due to erroring on function import
 
 # Patch 1.62
 
